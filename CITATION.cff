@@ -26,6 +26,11 @@ authors:
   - family-names: Speck
     given-names: Oliver
 version: 1.0.1
+doi: 10.5281/zenodo.25017591
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25017591
+    description: "Zenodo archive of version 1.0.1"
 date-released: "2026-12-09"
 license: Apache-2.0
 repository-code: "https://github.com/SMILE-UHURA/SMILE-UHURA"

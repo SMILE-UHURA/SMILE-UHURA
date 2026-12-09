@@ -1,5 +1,7 @@
 # SMILE-UHURA evaluation pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25017591.svg)](https://doi.org/10.5281/zenodo.25017591)
+
 `smile-uhura` is a general-purpose toolkit for evaluating and benchmarking 3D segmentations of
 vessels and other tubular structures (cerebral or retinal vasculature in volumetric scans,
 coronary arteries, airways, neurons and so on). It is not tied to any dataset, modality or
@@ -528,8 +530,25 @@ The Open dataset can be cited as:
 }
 ```
 
+To cite the software itself, use its Zenodo archive (this DOI is for v1.0.1, the version
+used for the paper):
+
+```bibtex
+@software{smileuhura_pipeline_2026,
+  title     = {{SMILE-UHURA} evaluation pipeline: evaluation and benchmarking of {3D}
+               vessel segmentation},
+  author    = {Chatterjee, Soumick and Mattern, Hendrik and Dubost, Florian and
+               Schreiber, Stefanie and N{\"u}rnberger, Andreas and Speck, Oliver},
+  publisher = {Zenodo},
+  version   = {1.0.1},
+  doi       = {10.5281/zenodo.25017591},
+  url       = {https://doi.org/10.5281/zenodo.25017591},
+  year      = {2026}
+}
+```
+
 The same information is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this
-repository". Each release of this repository is also archived on Zenodo with its own DOI.
+repository".
 
 Please also cite the works behind the metrics you report, in particular Taha and Hanbury
 (2015, EvaluateSegmentation), Aydin et al. (2021, balanced average Hausdorff distance), Shit
