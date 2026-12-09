@@ -30,7 +30,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/SMILE-UHURA/SMILE-UHURA"
+Homepage = "https://smile-uhura.github.io/"
+Repository = "https://github.com/SMILE-UHURA/SMILE-UHURA"
 Issues = "https://github.com/SMILE-UHURA/SMILE-UHURA/issues"
 
 [project.optional-dependencies]

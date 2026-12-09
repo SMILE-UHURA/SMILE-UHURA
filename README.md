@@ -25,7 +25,7 @@ smile-uhura run --config my_config.yaml           # results in ./smile_uhura_out
 ```
 
 The toolkit was developed for the
-[SMILE-UHURA challenge](https://www.soumick.com/en/uhura) (small vessel segmentation at
+[SMILE-UHURA challenge](https://smile-uhura.github.io/) (small vessel segmentation at
 mesoscopic scale from 7T MR angiograms, ISBI 2023) and is the code behind every quantitative
 result in the SMILE-UHURA paper. The paper's results can be regenerated with one command; see
 [Reproducing the paper](#reproducing-the-paper).
