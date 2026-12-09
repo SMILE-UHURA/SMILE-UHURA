@@ -7,7 +7,17 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from .config import safe_name
 from .metric_sets import ALL_METRICS
+
+_TEX_SPECIAL = {"\\": r"\textbackslash{}", "&": r"\&", "%": r"\%", "$": r"\$", "#": r"\#",
+                "_": r"\_", "{": r"\{", "}": r"\}", "~": r"\textasciitilde{}",
+                "^": r"\textasciicircum{}"}
+
+
+def tex(text) -> str:
+    """Escape LaTeX special characters in a method, metric or dataset name."""
+    return "".join(_TEX_SPECIAL.get(ch, ch) for ch in str(text))
 
 
 def summary_tables(df: pd.DataFrame, cols: list[str], out_dir: Path,
@@ -17,7 +27,7 @@ def summary_tables(df: pd.DataFrame, cols: list[str], out_dir: Path,
     if scopes is None:
         scopes = {"AllCases": df}
         for name, sub in df.groupby("Dataset"):
-            scopes[name] = sub
+            scopes[safe_name(name)] = sub
     for scope, sub in scopes.items():
         cols_present = [c for c in cols if c in sub.columns]
         med = sub.groupby("Method")[cols_present].median()
@@ -47,14 +57,14 @@ def latex_metric_table(df: pd.DataFrame, cols: list[str], caption: str, label: s
     q1 = df.groupby("Method").quantile(0.25, numeric_only=True)
     q3 = df.groupby("Method").quantile(0.75, numeric_only=True)
     idx = med[order_by].sort_values(ascending=not higher).index
-    header = " & ".join(ALL_METRICS.get(c, (c, True, ""))[0] for c in cols)
+    header = " & ".join(tex(ALL_METRICS.get(c, (c, True, ""))[0]) for c in cols)
     lines = ["\\begin{table*}[!htbp]", "\\centering", "\\footnotesize",
              f"\\caption{{{caption}}}", f"\\label{{{label}}}",
              "\\begin{tabular}{l" + "c" * len(cols) + "}", "  \\toprule",
              f"  Method & {header} \\\\", "  \\midrule"]
     for m in idx:
         cells = [_fmt(med.loc[m, c], q3.loc[m, c] - q1.loc[m, c], _decimals(c)) for c in cols]
-        lines.append(f"  {m} & " + " & ".join(cells) + " \\\\")
+        lines.append(f"  {tex(m)} & " + " & ".join(cells) + " \\\\")
     lines += ["  \\bottomrule", "\\end{tabular}", "\\end{table*}", ""]
     return "\n".join(lines)
 
@@ -68,7 +78,7 @@ def latex_discriminative_power(summary: pd.DataFrame) -> str:
              "\\begin{tabular}{lrrlrr}", "  \\toprule",
              "  Metric & $\\chi^2$ & df & $p$-value & $W$ & Sig.\\ pairs \\\\", "  \\midrule"]
     for _, r in summary.iterrows():
-        lines.append(f"  {r['label']} & {r['friedman_chi2']:.2f} & "
+        lines.append(f"  {tex(r['label'])} & {r['friedman_chi2']:.2f} & "
                       f"{int(r['n_methods'] - 1)} & {r['friedman_p']:.2e} & "
                       f"{r['kendall_W']:.3f} & {int(r['n_significant_pairs'])}/"
                       f"{int(r['n_possible_pairs'])} \\\\")
@@ -88,15 +98,15 @@ def write_all_tables(df: pd.DataFrame, metrics: dict[str, tuple[str, bool, str]]
 
     scopes = {"AllCases": (df, "combined cohort")}
     for name, sub in df.groupby("Dataset"):
-        scopes[name] = (sub, f"{name} dataset")
+        scopes[safe_name(name)] = (sub, f"{tex(name)} dataset")
     for scope, (sub, desc) in scopes.items():
         higher = metrics.get(order_by, (order_by, True, ""))[1]
-        tex = latex_metric_table(
+        table = latex_metric_table(
             sub, cols,
             f"Evaluation metrics on the {desc}, reported as median $\\pm$ interquartile "
-            f"range. Methods are ordered by median {order_by}.",
+            f"range. Methods are ordered by median {tex(order_by)}.",
             f"tab:metrics_{scope}", order_by=order_by, higher=higher)
-        (tex_dir / f"metrics_{scope}.tex").write_text(tex, encoding="utf-8")
+        (tex_dir / f"metrics_{scope}.tex").write_text(table, encoding="utf-8")
 
     (tex_dir / "metric_discriminative_power.tex").write_text(
         latex_discriminative_power(discriminative_summary), encoding="utf-8")
@@ -107,9 +117,9 @@ def latex_expert_correlation(expert: pd.DataFrame) -> str:
     columns = list(dict.fromkeys(zip(expert["dataset"], expert["criterion"])))
     datasets = list(dict.fromkeys(d for d, _ in columns))
     head1 = " & ".join(
-        f"\\multicolumn{{{sum(d == x for x, _ in columns)}}}{{c}}{{\\textit{{{d}}}}}"
+        f"\\multicolumn{{{sum(d == x for x, _ in columns)}}}{{c}}{{\\textit{{{tex(d)}}}}}"
         for d in datasets)
-    head2 = " & ".join(f"$\\rho$ vs {c}" for _, c in columns)
+    head2 = " & ".join(f"$\\rho$ vs {tex(c)}" for _, c in columns)
     lines = ["\\begin{table*}[!htbp]", "\\centering", "\\footnotesize",
              "\\caption{Spearman rank correlation between each metric's per-method median and "
              "the median expert rating, per dataset. Lower-is-better metrics were sign-flipped; "
@@ -125,6 +135,6 @@ def latex_expert_correlation(expert: pd.DataFrame) -> str:
             r = sub.loc[key]
             cell = f"{r['rho']:.3f}"
             cells.append(f"\\textbf{{{cell}}}" if r["significant"] else cell)
-        lines.append(f"  {sub['label'].iloc[0]} & " + " & ".join(cells) + " \\\\")
+        lines.append(f"  {tex(sub['label'].iloc[0])} & " + " & ".join(cells) + " \\\\")
     lines += ["  \\bottomrule", "\\end{tabular}", "\\end{table*}", ""]
     return "\n".join(lines)

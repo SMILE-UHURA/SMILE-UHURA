@@ -121,3 +121,11 @@ def test_full_reproduction(tmp_path):
     for col in ["Dice", "Jaccard", "VolSim", "MI", "bAVD", "clDice", "clPrecision",
                 "clRecall_r_le1", "BranchRecall_50", "BettiErr1"]:
         assert (merged[col] - merged[f"{col}_pub"]).abs().max() < 1e-9, col
+
+
+def test_latex_and_file_names_are_escaped():
+    from smile_uhura.config import safe_name
+    from smile_uhura.tables import tex
+
+    assert tex("ADAR_LAB 50% & more") == r"ADAR\_LAB 50\% \& more"
+    assert safe_name("../evil name") == "evil_name"

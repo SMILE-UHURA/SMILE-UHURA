@@ -10,6 +10,7 @@ environment variables such as ${SMILE_UHURA_DATA} are expanded.
 from __future__ import annotations
 
 import os
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -52,6 +53,11 @@ class PipelineConfig:
     method_order: list[str] = field(default_factory=list)  # display order in plots; default: baselines first
     percase_csv: Path | None = None       # use this metrics CSV instead of out_dir/metrics_percase.csv
     expert_ratings: Path | None = None    # optional CSV: Dataset, Method, one column per rating criterion
+
+
+def safe_name(name: str) -> str:
+    """A dataset or method name made safe for use inside an output file name."""
+    return re.sub(r"[^A-Za-z0-9.-]+", "_", str(name)).strip("._") or "unnamed"
 
 
 def _resolve(base: Path, value: str) -> Path:

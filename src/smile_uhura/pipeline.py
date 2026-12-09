@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from .config import PipelineConfig
+from .config import PipelineConfig, safe_name
 from .metric_sets import metric_set
 from .plots import box_plot, cd_diagram, discriminative_power_bar, redundancy_heatmap
 from .ranking import consolidated_ranking
@@ -46,7 +46,7 @@ def best_baseline(df: pd.DataFrame, baselines: list[str], metric: str, higher: b
 def write_box_plots(cfg: PipelineConfig, df: pd.DataFrame, metrics: dict) -> None:
     plots_dir = cfg.out_dir / "plots" / "box"
     order = method_order(cfg, df)
-    scopes = {"AllCases": df, **{name: sub for name, sub in df.groupby("Dataset")}}
+    scopes = {"AllCases": df, **{safe_name(n): sub for n, sub in df.groupby("Dataset")}}
     for metric, (label, higher, _fam) in metrics.items():
         if metric not in df.columns:
             continue
@@ -88,7 +88,7 @@ def run_stats_tables_plots(cfg: PipelineConfig, df: pd.DataFrame | None = None) 
         r["_posthoc"].to_csv(tables_dir / f"conover_pvalues_{metric}.csv")
     for baseline in cfg.baselines:
         w = wilcoxon_vs_baseline(df, baseline, metrics, alpha=cfg.alpha)
-        safe = baseline.replace(" ", "_").replace("-", "_")
+        safe = safe_name(baseline)
         w.to_csv(tables_dir / f"wilcoxon_vs_{safe}.csv", index=False)
 
     write_all_tables(df, metrics, summary, cfg.out_dir, order_by=primary)
