@@ -1,24 +1,40 @@
 # SMILE-UHURA evaluation pipeline
 
-`smile-uhura` is the evaluation and plotting pipeline of the
-[SMILE-UHURA challenge](https://www.soumick.com/en/uhura) (small vessel segmentation at
-mesoscopic scale from 7T MR angiograms, ISBI 2023). It contains every script used for the
-quantitative evaluation in the SMILE-UHURA paper, and it works for any 3D binary vessel
-segmentation project: point a YAML file at a folder of reference segmentations and a folder
-of predictions, and it produces
+`smile-uhura` is a general-purpose toolkit for evaluating and benchmarking 3D segmentations of
+vessels and other tubular structures (cerebral or retinal vasculature in volumetric scans,
+coronary arteries, airways, neurons and so on). It is not tied to any dataset, modality or
+challenge: you describe your own data in a short YAML file, listing one folder of reference
+segmentations and one folder of predictions per method, for as many methods and datasets as
+you like, and it produces
 
 - per-case values of 28 metrics, covering voxel overlap, boundary agreement, centreline
   agreement, calibre-stratified (vessel width) recall, branch detection and topology;
-- the rank-based statistical analysis used in the paper: Friedman test with Kendall's *W*,
+- a rank-based statistical comparison of the methods: Friedman test with Kendall's *W*,
   Conover-Friedman post hoc tests with Holm correction, critical difference diagrams, Wilcoxon
   signed-rank tests against baseline methods, metric redundancy and ranking agreement
-  analyses, and correlation with expert ratings;
+  analyses, and, if you have them, correlation with expert ratings;
 - summary tables as CSV and as drop-in LaTeX, box plots per dataset, and a consolidated
   benchmark ranking.
 
-The figures and tables of the paper can be regenerated with a single command from the
-per-case results shipped in this repository (no image data needed), and the per-case results
-themselves can be recomputed from the challenge data.
+Using it on your own data takes three steps:
+
+```bash
+pip install -e .                                  # from a clone of this repository
+cp configs/example.yaml my_config.yaml            # then set gt_dir and pred_root
+smile-uhura run --config my_config.yaml           # results in ./smile_uhura_outputs
+```
+
+The toolkit was developed for the
+[SMILE-UHURA challenge](https://www.soumick.com/en/uhura) (small vessel segmentation at
+mesoscopic scale from 7T MR angiograms, ISBI 2023) and is the code behind every quantitative
+result in the SMILE-UHURA paper. The paper's results can be regenerated with one command; see
+[Reproducing the paper](#reproducing-the-paper).
+
+**Scope.** Inputs are 3D binary masks in NIfTI format (`.nii` or `.nii.gz`); any voxel above
+zero is foreground. Distances, radii and patch sizes are measured in voxels, and the default
+calibre bins and topology patch size were chosen for vessels a few voxels wide (see
+[Notes and limitations](#notes-and-limitations)). 2D images, multi-class label maps and other
+file formats would need converting first.
 
 ## Contents
 
@@ -366,6 +382,8 @@ pytest
 - Everything is reported in voxels. The SMILE-UHURA data are 0.3 mm isotropic, so 1 voxel
   corresponds to 0.3 mm; convert with your own voxel spacing if you need physical units.
   Spacing in the NIfTI headers is not used, which keeps results independent of header errors.
+  Because of this, the distance-based metrics assume isotropic voxels; resample anisotropic
+  data to an isotropic grid before evaluating it.
 - The calibre bins and patch size are defined in voxels and were chosen for 0.3 mm data; they
   are constants at the top of `smile_uhura/metrics/core.py` and can be changed there.
 - Rank-based tests have little power with few cases. The paper therefore tests only on the
