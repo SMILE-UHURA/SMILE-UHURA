@@ -375,15 +375,90 @@ pytest
 
 ## Citation
 
-If you use this pipeline or the SMILE-UHURA data, please cite the challenge paper:
+If you use this pipeline or the SMILE-UHURA data, please cite the challenge paper, which has
+been accepted for publication in *Medical Image Analysis*:
+
+```bibtex
+@article{chatterjee2026smileuhura,
+  title   = {{SMILE-UHURA} Challenge - Small Vessel Segmentation at Mesoscopic
+             Scale from Ultra-High Resolution {7T} Magnetic Resonance Angiograms},
+  author  = {Chatterjee, Soumick and
+            Mattern, Hendrik and
+            Dörner, Marc and
+            Sciarra, Alessandro and
+            Dubost, Florian and
+            Schnurre, Hannes and
+            Khatun, Rupali and
+            Yu, Chun-Chih and
+            Hsieh, Tsung-Lin and
+            Tsai, Yi-Shan and
+            Fang, Yi-Zeng and
+            Yang, Yung-Ching and
+            Huang, Juinn-Dar and
+            Xu, Marshall and
+            Liu, Siyu and
+            Ribeiro, Fernanda L. and
+            Bollmann, Saskia and
+            Chintalapati, Karthikesh Varma and
+            Radhakrishna, Chethan Mysuru and
+            Kumar, Sri Chandana Hudukula Ram and
+            Sutrave, Raviteja and
+            Qayyum, Abdul and
+            Mazher, Moona and
+            Razzak, Imran and
+            Rodero, Cristobal and
+            Niederer, Steven A. and
+            Lin, Fengming and
+            Xia, Yan and
+            Wang, Jiacheng and
+            Qiu, Riyu and
+            Wang, Liansheng and
+            Yazdan Panah, Arya and
+            El Jurdi, Rosana and
+            Fu, Guanghui and
+            Arslan, Janan and
+            Vaillant, Ghislain and
+            Valabregue, Romain and
+            Dormont, Didier and
+            Stankoff, Bruno and
+            Colliot, Olivier and
+            Vargas, Luisa and
+            Chacón, Isai Daniel and
+            Pitsiorlas, Ioannis and
+            Arbeláez, Pablo and
+            Zuluaga, Maria A. and
+            Schreiber, Stefanie and
+            Speck, Oliver and
+            Nürnberger, Andreas},
+  journal = {Medical Image Analysis},
+  year    = {2026},
+  note    = {Accepted for publication}
+}
+```
+
+The preprint is available on arXiv:
 
 ```bibtex
 @article{chatterjee2024smileuhura,
-  title   = {{SMILE-UHURA} Challenge -- Small Vessel Segmentation at Mesoscopic Scale from
-             Ultra-High Resolution {7T} Magnetic Resonance Angiograms},
+  title   = {{SMILE-UHURA} Challenge - Small Vessel Segmentation at Mesoscopic
+             Scale from Ultra-High Resolution {7T} Magnetic Resonance Angiograms},
   author  = {Chatterjee, Soumick and others},
   journal = {arXiv preprint arXiv:2411.09593},
   year    = {2024}
+}
+```
+
+The Open dataset can be cited as:
+
+```bibtex
+@misc{chatterjee2022smileuhuradata,
+  title     = {{SMILE-UHURA}: Small Vessel Segmentation at Mesoscopic Scale from
+               Ultra-High Resolution {7T} Magnetic Resonance Angiograms},
+  author    = {Chatterjee, Soumick and Mattern, Hendrik and Dubost, Florian and
+               Schreiber, Stefanie and N{\"u}rnberger, Andreas and Speck, Oliver},
+  publisher = {Synapse},
+  doi       = {10.7303/SYN47164761},
+  year      = {2022}
 }
 ```
 
