@@ -200,3 +200,30 @@ def expert_correlation(df: pd.DataFrame, ratings: pd.DataFrame,
             for b, pa in zip(block, adj):
                 rows.append({**b, "p_holm": float(pa), "significant": bool(pa < alpha)})
     return pd.DataFrame(rows)
+
+
+def summarise_ratings(ratings: pd.DataFrame, volumes: set[tuple[str, str]] | None = None,
+                      gate: dict[str, str] | None = None) -> pd.DataFrame:
+    """Per-method median expert rating from individual ratings.
+
+    `ratings` has one row per rater, volume and method: columns Dataset, Volume, Method,
+    Rater and one numeric column per criterion. For each volume and method the raters'
+    scores are averaged, then the median over volumes is taken per dataset and method.
+
+    Only volumes rated for every method are used. `volumes` optionally restricts this
+    further to a set of (Dataset, Volume) pairs, for example the volumes that have a
+    reference segmentation. `gate` maps a criterion to another one that overrides it:
+    {"Q1": "Q2"} sets a rater's Q1 to 0 wherever that rater gave Q2 = 0.
+    """
+    ratings = ratings.copy()
+    criteria = [c for c in ratings.columns if c not in ("Dataset", "Volume", "Method", "Rater")]
+    for target, source in (gate or {}).items():
+        ratings.loc[ratings[source] == 0, target] = 0
+    n_methods = ratings["Method"].nunique()
+    complete = ratings.groupby(["Dataset", "Volume"])["Method"].nunique() == n_methods
+    keep = set(complete[complete].index)
+    if volumes is not None:
+        keep &= set(volumes)
+    ratings = ratings[[k in keep for k in zip(ratings["Dataset"], ratings["Volume"])]]
+    per_volume = ratings.groupby(["Dataset", "Volume", "Method"])[criteria].mean()
+    return per_volume.groupby(["Dataset", "Method"]).median().reset_index()

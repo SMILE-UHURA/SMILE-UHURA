@@ -15,7 +15,8 @@ baselines:
 alpha: 0.05
 n_bootstrap: 2000
 random_seed: 0
-expert_ratings: ../paper_results/expert_ratings.csv
+expert_ratings: ../paper_results/expert_ratings_per_volume.csv
+expert_rating_gate: {Q1: Q2}    # a rater's Q1 counts as 0 where that rater gave Q2 = 0
 
 # Method order used in the manuscript's figures and tables.
 method_order:

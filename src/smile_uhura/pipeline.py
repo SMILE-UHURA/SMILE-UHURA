@@ -17,6 +17,7 @@ from .plots import box_plot, cd_diagram, discriminative_power_bar, redundancy_he
 from .ranking import consolidated_ranking
 from .runner import PERCASE_CSV_NAME, run_metrics
 from .stats import (complementarity_vs_primary, discriminative_power, expert_correlation,
+                    summarise_ratings,
                     redundancy, wilcoxon_vs_baseline)
 from .tables import latex_expert_correlation, write_all_tables
 
@@ -96,10 +97,23 @@ def run_stats_tables_plots(cfg: PipelineConfig, df: pd.DataFrame | None = None) 
     expert = None
     if cfg.expert_ratings is not None:
         ratings = pd.read_csv(cfg.expert_ratings)
-        expert = expert_correlation(df, ratings, metrics, alpha=cfg.alpha)
-        expert.to_csv(tables_dir / "metric_expert_correlation.csv", index=False)
-        (tables_dir / "tex" / "metric_expert_correlation.tex").write_text(
-            latex_expert_correlation(expert), encoding="utf-8")
+        if "Rater" in ratings.columns:
+            # individual ratings: correlate on the volumes that have a reference (and so
+            # metric values), and also on every rated volume
+            with_reference = set(zip(df["Dataset"], df["Case"]))
+            summaries = {
+                "": summarise_ratings(ratings, with_reference, cfg.expert_rating_gate),
+                "_all_rated": summarise_ratings(ratings, None, cfg.expert_rating_gate),
+            }
+        else:
+            summaries = {"": ratings}   # already per-method median ratings
+        for suffix, summary_ratings in summaries.items():
+            table = expert_correlation(df, summary_ratings, metrics, alpha=cfg.alpha)
+            summary_ratings.to_csv(tables_dir / f"expert_ratings_median{suffix}.csv", index=False)
+            table.to_csv(tables_dir / f"metric_expert_correlation{suffix}.csv", index=False)
+            (tables_dir / "tex" / f"metric_expert_correlation{suffix}.tex").write_text(
+                latex_expert_correlation(table), encoding="utf-8")
+            expert = table if expert is None else expert
 
     plots_dir = cfg.out_dir / "plots"
     for metric, r in results.items():

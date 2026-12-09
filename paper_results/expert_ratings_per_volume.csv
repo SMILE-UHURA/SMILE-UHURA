@@ -1,0 +1,940 @@
+Dataset,Volume,Method,Rater,Q1,Q2
+Open,sub001,ADAR_LAB SwinUNETR,R1,3.0,2.0
+Open,sub001,ADAR_LAB SwinUNETR,R2,3.0,4.0
+Open,sub001,ADAR_LAB SwinUNETR,R3,3.0,2.0
+Open,sub001,ADAR_LAB TriUNet,R1,2.0,3.0
+Open,sub001,ADAR_LAB TriUNet,R2,3.0,3.0
+Open,sub001,ADAR_LAB TriUNet,R3,3.0,3.0
+Open,sub001,ADAR_LAB UNesT,R1,2.0,3.0
+Open,sub001,ADAR_LAB UNesT,R2,1.0,3.0
+Open,sub001,ADAR_LAB UNesT,R3,1.0,1.0
+Open,sub001,ADAR_LAB nnUNet,R1,3.0,3.0
+Open,sub001,ADAR_LAB nnUNet,R2,3.0,4.0
+Open,sub001,ADAR_LAB nnUNet,R3,4.0,3.0
+Open,sub001,Baseline DS6,R1,3.0,3.0
+Open,sub001,Baseline DS6,R2,4.0,5.0
+Open,sub001,Baseline DS6,R3,4.0,3.0
+Open,sub001,Baseline UNet MSS,R1,3.0,3.0
+Open,sub001,Baseline UNet MSS,R2,5.0,4.0
+Open,sub001,Baseline UNet MSS,R3,2.0,2.0
+Open,sub001,Dolphins,R1,3.0,3.0
+Open,sub001,Dolphins,R2,4.0,5.0
+Open,sub001,Dolphins,R3,4.0,4.0
+Open,sub001,EURECOM-UNIANDES,R1,3.0,3.0
+Open,sub001,EURECOM-UNIANDES,R2,3.0,4.0
+Open,sub001,EURECOM-UNIANDES,R3,3.0,3.0
+Open,sub001,FunPixel,R1,2.0,2.0
+Open,sub001,FunPixel,R2,3.0,3.0
+Open,sub001,FunPixel,R3,3.0,3.0
+Open,sub001,Koala Manual,R1,3.0,2.0
+Open,sub001,Koala Manual,R2,4.0,3.0
+Open,sub001,Koala Manual,R3,1.0,1.0
+Open,sub001,Koala OM1,R1,2.0,2.0
+Open,sub001,Koala OM1,R2,4.0,2.0
+Open,sub001,Koala OM1,R3,1.0,2.0
+Open,sub001,Koala OM2,R1,3.0,3.0
+Open,sub001,Koala OM2,R2,4.0,3.0
+Open,sub001,Koala OM2,R3,2.0,1.0
+Open,sub001,LSGroup,R1,3.0,3.0
+Open,sub001,LSGroup,R2,4.0,5.0
+Open,sub001,LSGroup,R3,3.0,3.0
+Open,sub001,PBI Scrolling 2D UNet,R1,2.0,3.0
+Open,sub001,PBI Scrolling 2D UNet,R2,3.0,4.0
+Open,sub001,PBI Scrolling 2D UNet,R3,3.0,2.0
+Open,sub001,PBI nnUNet,R1,3.0,3.0
+Open,sub001,PBI nnUNet,R2,3.0,5.0
+Open,sub001,PBI nnUNet,R3,4.0,3.0
+Open,sub001,neuRoSliCCe DS6_MIP,R1,3.0,3.0
+Open,sub001,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Open,sub001,neuRoSliCCe DS6_MIP,R3,3.0,2.0
+Open,sub001,neuRoSliCCe MIP,R1,3.0,2.0
+Open,sub001,neuRoSliCCe MIP,R2,5.0,4.0
+Open,sub001,neuRoSliCCe MIP,R3,2.0,2.0
+Open,sub001,neuRoSliCCe multiMIP,R1,4.0,3.0
+Open,sub001,neuRoSliCCe multiMIP,R2,5.0,4.0
+Open,sub001,neuRoSliCCe multiMIP,R3,4.0,3.0
+Open,sub002,ADAR_LAB SwinUNETR,R1,3.0,2.0
+Open,sub002,ADAR_LAB SwinUNETR,R2,4.0,3.0
+Open,sub002,ADAR_LAB SwinUNETR,R3,2.0,3.0
+Open,sub002,ADAR_LAB TriUNet,R1,2.0,2.0
+Open,sub002,ADAR_LAB TriUNet,R2,3.0,3.0
+Open,sub002,ADAR_LAB TriUNet,R3,3.0,3.0
+Open,sub002,ADAR_LAB UNesT,R1,1.0,2.0
+Open,sub002,ADAR_LAB UNesT,R2,1.0,2.0
+Open,sub002,ADAR_LAB UNesT,R3,1.0,1.0
+Open,sub002,ADAR_LAB nnUNet,R1,3.0,2.0
+Open,sub002,ADAR_LAB nnUNet,R2,5.0,3.0
+Open,sub002,ADAR_LAB nnUNet,R3,1.0,1.0
+Open,sub002,Baseline DS6,R1,3.0,3.0
+Open,sub002,Baseline DS6,R2,5.0,5.0
+Open,sub002,Baseline DS6,R3,3.0,2.0
+Open,sub002,Baseline UNet MSS,R1,3.0,3.0
+Open,sub002,Baseline UNet MSS,R2,5.0,5.0
+Open,sub002,Baseline UNet MSS,R3,3.0,1.0
+Open,sub002,Dolphins,R1,3.0,3.0
+Open,sub002,Dolphins,R2,4.0,5.0
+Open,sub002,Dolphins,R3,4.0,3.0
+Open,sub002,EURECOM-UNIANDES,R1,2.0,3.0
+Open,sub002,EURECOM-UNIANDES,R2,3.0,3.0
+Open,sub002,EURECOM-UNIANDES,R3,4.0,2.0
+Open,sub002,FunPixel,R1,2.0,2.0
+Open,sub002,FunPixel,R2,3.0,2.0
+Open,sub002,FunPixel,R3,3.0,3.0
+Open,sub002,Koala Manual,R1,3.0,3.0
+Open,sub002,Koala Manual,R2,4.0,3.0
+Open,sub002,Koala Manual,R3,1.0,1.0
+Open,sub002,Koala OM1,R1,2.0,2.0
+Open,sub002,Koala OM1,R2,4.0,2.0
+Open,sub002,Koala OM1,R3,3.0,2.0
+Open,sub002,Koala OM2,R1,3.0,3.0
+Open,sub002,Koala OM2,R2,5.0,4.0
+Open,sub002,Koala OM2,R3,2.0,2.0
+Open,sub002,LSGroup,R1,2.0,3.0
+Open,sub002,LSGroup,R2,4.0,5.0
+Open,sub002,LSGroup,R3,3.0,3.0
+Open,sub002,PBI Scrolling 2D UNet,R1,2.0,3.0
+Open,sub002,PBI Scrolling 2D UNet,R2,4.0,4.0
+Open,sub002,PBI Scrolling 2D UNet,R3,4.0,3.0
+Open,sub002,PBI nnUNet,R1,2.0,3.0
+Open,sub002,PBI nnUNet,R2,4.0,5.0
+Open,sub002,PBI nnUNet,R3,4.0,3.0
+Open,sub002,neuRoSliCCe DS6_MIP,R1,3.0,3.0
+Open,sub002,neuRoSliCCe DS6_MIP,R2,5.0,3.0
+Open,sub002,neuRoSliCCe DS6_MIP,R3,2.0,2.0
+Open,sub002,neuRoSliCCe MIP,R1,3.0,3.0
+Open,sub002,neuRoSliCCe MIP,R2,5.0,3.0
+Open,sub002,neuRoSliCCe MIP,R3,2.0,1.0
+Open,sub002,neuRoSliCCe multiMIP,R1,3.0,3.0
+Open,sub002,neuRoSliCCe multiMIP,R2,5.0,5.0
+Open,sub002,neuRoSliCCe multiMIP,R3,4.0,4.0
+Open,sub003,ADAR_LAB SwinUNETR,R1,3.0,3.0
+Open,sub003,ADAR_LAB SwinUNETR,R2,3.0,3.0
+Open,sub003,ADAR_LAB SwinUNETR,R3,3.0,2.0
+Open,sub003,ADAR_LAB TriUNet,R1,3.0,3.0
+Open,sub003,ADAR_LAB TriUNet,R2,3.0,3.0
+Open,sub003,ADAR_LAB TriUNet,R3,3.0,3.0
+Open,sub003,ADAR_LAB UNesT,R1,2.0,3.0
+Open,sub003,ADAR_LAB UNesT,R2,1.0,1.0
+Open,sub003,ADAR_LAB UNesT,R3,2.0,1.0
+Open,sub003,ADAR_LAB nnUNet,R1,3.0,3.0
+Open,sub003,ADAR_LAB nnUNet,R2,3.0,4.0
+Open,sub003,ADAR_LAB nnUNet,R3,3.0,3.0
+Open,sub003,Baseline DS6,R1,3.0,3.0
+Open,sub003,Baseline DS6,R2,4.0,4.0
+Open,sub003,Baseline DS6,R3,3.0,2.0
+Open,sub003,Baseline UNet MSS,R1,3.0,3.0
+Open,sub003,Baseline UNet MSS,R2,5.0,5.0
+Open,sub003,Baseline UNet MSS,R3,1.0,1.0
+Open,sub003,Dolphins,R1,3.0,3.0
+Open,sub003,Dolphins,R2,4.0,5.0
+Open,sub003,Dolphins,R3,3.0,3.0
+Open,sub003,EURECOM-UNIANDES,R1,2.0,3.0
+Open,sub003,EURECOM-UNIANDES,R2,3.0,4.0
+Open,sub003,EURECOM-UNIANDES,R3,4.0,3.0
+Open,sub003,FunPixel,R1,3.0,3.0
+Open,sub003,FunPixel,R2,4.0,2.0
+Open,sub003,FunPixel,R3,3.0,2.0
+Open,sub003,Koala Manual,R1,4.0,3.0
+Open,sub003,Koala Manual,R2,5.0,2.0
+Open,sub003,Koala Manual,R3,1.0,0.0
+Open,sub003,Koala OM1,R1,4.0,2.0
+Open,sub003,Koala OM1,R2,4.0,1.0
+Open,sub003,Koala OM1,R3,0.0,0.0
+Open,sub003,Koala OM2,R1,3.0,3.0
+Open,sub003,Koala OM2,R2,3.0,2.0
+Open,sub003,Koala OM2,R3,2.0,1.0
+Open,sub003,LSGroup,R1,3.0,4.0
+Open,sub003,LSGroup,R2,4.0,5.0
+Open,sub003,LSGroup,R3,3.0,3.0
+Open,sub003,PBI Scrolling 2D UNet,R1,3.0,3.0
+Open,sub003,PBI Scrolling 2D UNet,R2,3.0,4.0
+Open,sub003,PBI Scrolling 2D UNet,R3,3.0,2.0
+Open,sub003,PBI nnUNet,R1,3.0,3.0
+Open,sub003,PBI nnUNet,R2,4.0,5.0
+Open,sub003,PBI nnUNet,R3,3.0,3.0
+Open,sub003,neuRoSliCCe DS6_MIP,R1,4.0,4.0
+Open,sub003,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Open,sub003,neuRoSliCCe DS6_MIP,R3,3.0,1.0
+Open,sub003,neuRoSliCCe MIP,R1,4.0,4.0
+Open,sub003,neuRoSliCCe MIP,R2,4.0,4.0
+Open,sub003,neuRoSliCCe MIP,R3,3.0,1.0
+Open,sub003,neuRoSliCCe multiMIP,R1,4.0,3.0
+Open,sub003,neuRoSliCCe multiMIP,R2,5.0,4.0
+Open,sub003,neuRoSliCCe multiMIP,R3,2.0,2.0
+Open,sub010,ADAR_LAB SwinUNETR,R1,3.0,3.0
+Open,sub010,ADAR_LAB SwinUNETR,R2,3.0,4.0
+Open,sub010,ADAR_LAB SwinUNETR,R3,3.0,2.0
+Open,sub010,ADAR_LAB TriUNet,R1,2.0,3.0
+Open,sub010,ADAR_LAB TriUNet,R2,4.0,4.0
+Open,sub010,ADAR_LAB TriUNet,R3,3.0,2.0
+Open,sub010,ADAR_LAB UNesT,R1,2.0,3.0
+Open,sub010,ADAR_LAB UNesT,R2,0.0,2.0
+Open,sub010,ADAR_LAB UNesT,R3,1.0,1.0
+Open,sub010,ADAR_LAB nnUNet,R1,3.0,3.0
+Open,sub010,ADAR_LAB nnUNet,R2,4.0,4.0
+Open,sub010,ADAR_LAB nnUNet,R3,3.0,2.0
+Open,sub010,Baseline DS6,R1,3.0,3.0
+Open,sub010,Baseline DS6,R2,4.0,4.0
+Open,sub010,Baseline DS6,R3,3.0,2.0
+Open,sub010,Baseline UNet MSS,R1,3.0,3.0
+Open,sub010,Baseline UNet MSS,R2,5.0,5.0
+Open,sub010,Baseline UNet MSS,R3,3.0,2.0
+Open,sub010,Dolphins,R1,3.0,3.0
+Open,sub010,Dolphins,R2,4.0,5.0
+Open,sub010,Dolphins,R3,4.0,3.0
+Open,sub010,EURECOM-UNIANDES,R1,3.0,3.0
+Open,sub010,EURECOM-UNIANDES,R2,3.0,4.0
+Open,sub010,EURECOM-UNIANDES,R3,3.0,2.0
+Open,sub010,FunPixel,R1,3.0,2.0
+Open,sub010,FunPixel,R2,4.0,3.0
+Open,sub010,FunPixel,R3,3.0,1.0
+Open,sub010,Koala Manual,R1,4.0,2.0
+Open,sub010,Koala Manual,R2,5.0,0.0
+Open,sub010,Koala Manual,R3,0.0,0.0
+Open,sub010,Koala OM1,R1,3.0,1.0
+Open,sub010,Koala OM1,R2,5.0,0.0
+Open,sub010,Koala OM1,R3,0.0,0.0
+Open,sub010,Koala OM2,R1,4.0,2.0
+Open,sub010,Koala OM2,R2,4.0,3.0
+Open,sub010,Koala OM2,R3,2.0,1.0
+Open,sub010,LSGroup,R1,3.0,3.0
+Open,sub010,LSGroup,R2,4.0,5.0
+Open,sub010,LSGroup,R3,4.0,3.0
+Open,sub010,PBI Scrolling 2D UNet,R1,3.0,3.0
+Open,sub010,PBI Scrolling 2D UNet,R2,3.0,3.0
+Open,sub010,PBI Scrolling 2D UNet,R3,3.0,2.0
+Open,sub010,PBI nnUNet,R1,3.0,3.0
+Open,sub010,PBI nnUNet,R2,4.0,5.0
+Open,sub010,PBI nnUNet,R3,3.0,3.0
+Open,sub010,neuRoSliCCe DS6_MIP,R1,3.0,3.0
+Open,sub010,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Open,sub010,neuRoSliCCe DS6_MIP,R3,3.0,2.0
+Open,sub010,neuRoSliCCe MIP,R1,4.0,3.0
+Open,sub010,neuRoSliCCe MIP,R2,5.0,4.0
+Open,sub010,neuRoSliCCe MIP,R3,2.0,1.0
+Open,sub010,neuRoSliCCe multiMIP,R1,4.0,3.0
+Open,sub010,neuRoSliCCe multiMIP,R2,5.0,4.0
+Open,sub010,neuRoSliCCe multiMIP,R3,3.0,3.0
+Open,sub013,ADAR_LAB SwinUNETR,R1,3.0,3.0
+Open,sub013,ADAR_LAB SwinUNETR,R2,3.0,3.0
+Open,sub013,ADAR_LAB SwinUNETR,R3,3.0,2.0
+Open,sub013,ADAR_LAB TriUNet,R1,2.0,3.0
+Open,sub013,ADAR_LAB TriUNet,R2,3.0,5.0
+Open,sub013,ADAR_LAB TriUNet,R3,3.0,2.0
+Open,sub013,ADAR_LAB UNesT,R1,2.0,3.0
+Open,sub013,ADAR_LAB UNesT,R2,1.0,2.0
+Open,sub013,ADAR_LAB UNesT,R3,1.0,0.0
+Open,sub013,ADAR_LAB nnUNet,R1,3.0,3.0
+Open,sub013,ADAR_LAB nnUNet,R2,3.0,4.0
+Open,sub013,ADAR_LAB nnUNet,R3,3.0,1.0
+Open,sub013,Baseline DS6,R1,3.0,3.0
+Open,sub013,Baseline DS6,R2,4.0,4.0
+Open,sub013,Baseline DS6,R3,3.0,3.0
+Open,sub013,Baseline UNet MSS,R1,3.0,3.0
+Open,sub013,Baseline UNet MSS,R2,4.0,4.0
+Open,sub013,Baseline UNet MSS,R3,2.0,1.0
+Open,sub013,Dolphins,R1,3.0,3.0
+Open,sub013,Dolphins,R2,4.0,5.0
+Open,sub013,Dolphins,R3,3.0,2.0
+Open,sub013,EURECOM-UNIANDES,R1,3.0,3.0
+Open,sub013,EURECOM-UNIANDES,R2,3.0,4.0
+Open,sub013,EURECOM-UNIANDES,R3,1.0,2.0
+Open,sub013,FunPixel,R1,2.0,2.0
+Open,sub013,FunPixel,R2,4.0,3.0
+Open,sub013,FunPixel,R3,2.0,1.0
+Open,sub013,Koala Manual,R1,4.0,2.0
+Open,sub013,Koala Manual,R2,5.0,0.0
+Open,sub013,Koala Manual,R3,0.0,0.0
+Open,sub013,Koala OM1,R1,2.0,2.0
+Open,sub013,Koala OM1,R2,5.0,0.0
+Open,sub013,Koala OM1,R3,0.0,0.0
+Open,sub013,Koala OM2,R1,3.0,4.0
+Open,sub013,Koala OM2,R2,3.0,2.0
+Open,sub013,Koala OM2,R3,2.0,1.0
+Open,sub013,LSGroup,R1,2.0,3.0
+Open,sub013,LSGroup,R2,4.0,5.0
+Open,sub013,LSGroup,R3,3.0,2.0
+Open,sub013,PBI Scrolling 2D UNet,R1,3.0,3.0
+Open,sub013,PBI Scrolling 2D UNet,R2,3.0,3.0
+Open,sub013,PBI Scrolling 2D UNet,R3,2.0,2.0
+Open,sub013,PBI nnUNet,R1,3.0,3.0
+Open,sub013,PBI nnUNet,R2,3.0,5.0
+Open,sub013,PBI nnUNet,R3,2.0,2.0
+Open,sub013,neuRoSliCCe DS6_MIP,R1,3.0,3.0
+Open,sub013,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Open,sub013,neuRoSliCCe DS6_MIP,R3,2.0,2.0
+Open,sub013,neuRoSliCCe MIP,R1,2.0,2.0
+Open,sub013,neuRoSliCCe MIP,R2,5.0,4.0
+Open,sub013,neuRoSliCCe MIP,R3,1.0,1.0
+Open,sub013,neuRoSliCCe multiMIP,R1,3.0,3.0
+Open,sub013,neuRoSliCCe multiMIP,R2,5.0,4.0
+Open,sub013,neuRoSliCCe multiMIP,R3,2.0,1.0
+Open,sub016,ADAR_LAB SwinUNETR,R1,2.0,2.0
+Open,sub016,ADAR_LAB SwinUNETR,R2,3.0,3.0
+Open,sub016,ADAR_LAB SwinUNETR,R3,3.0,3.0
+Open,sub016,ADAR_LAB TriUNet,R1,2.0,3.0
+Open,sub016,ADAR_LAB TriUNet,R2,3.0,3.0
+Open,sub016,ADAR_LAB TriUNet,R3,3.0,1.0
+Open,sub016,ADAR_LAB UNesT,R1,2.0,3.0
+Open,sub016,ADAR_LAB UNesT,R2,1.0,1.0
+Open,sub016,ADAR_LAB UNesT,R3,1.0,1.0
+Open,sub016,ADAR_LAB nnUNet,R1,3.0,3.0
+Open,sub016,ADAR_LAB nnUNet,R2,3.0,3.0
+Open,sub016,ADAR_LAB nnUNet,R3,3.0,2.0
+Open,sub016,Baseline DS6,R1,3.0,3.0
+Open,sub016,Baseline DS6,R2,4.0,4.0
+Open,sub016,Baseline DS6,R3,4.0,4.0
+Open,sub016,Baseline UNet MSS,R1,3.0,3.0
+Open,sub016,Baseline UNet MSS,R2,5.0,4.0
+Open,sub016,Baseline UNet MSS,R3,4.0,4.0
+Open,sub016,Dolphins,R1,3.0,3.0
+Open,sub016,Dolphins,R2,4.0,5.0
+Open,sub016,Dolphins,R3,3.0,4.0
+Open,sub016,EURECOM-UNIANDES,R1,2.0,2.0
+Open,sub016,EURECOM-UNIANDES,R2,2.0,4.0
+Open,sub016,EURECOM-UNIANDES,R3,2.0,1.0
+Open,sub016,FunPixel,R1,2.0,2.0
+Open,sub016,FunPixel,R2,3.0,3.0
+Open,sub016,FunPixel,R3,3.0,2.0
+Open,sub016,Koala Manual,R1,3.0,2.0
+Open,sub016,Koala Manual,R2,5.0,2.0
+Open,sub016,Koala Manual,R3,1.0,1.0
+Open,sub016,Koala OM1,R1,2.0,2.0
+Open,sub016,Koala OM1,R2,5.0,1.0
+Open,sub016,Koala OM1,R3,2.0,1.0
+Open,sub016,Koala OM2,R1,3.0,3.0
+Open,sub016,Koala OM2,R2,3.0,3.0
+Open,sub016,Koala OM2,R3,2.0,1.0
+Open,sub016,LSGroup,R1,3.0,3.0
+Open,sub016,LSGroup,R2,4.0,5.0
+Open,sub016,LSGroup,R3,2.0,3.0
+Open,sub016,PBI Scrolling 2D UNet,R1,2.0,3.0
+Open,sub016,PBI Scrolling 2D UNet,R2,2.0,4.0
+Open,sub016,PBI Scrolling 2D UNet,R3,3.0,3.0
+Open,sub016,PBI nnUNet,R1,2.0,3.0
+Open,sub016,PBI nnUNet,R2,4.0,5.0
+Open,sub016,PBI nnUNet,R3,4.0,3.0
+Open,sub016,neuRoSliCCe DS6_MIP,R1,3.0,3.0
+Open,sub016,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Open,sub016,neuRoSliCCe DS6_MIP,R3,2.0,2.0
+Open,sub016,neuRoSliCCe MIP,R1,3.0,2.0
+Open,sub016,neuRoSliCCe MIP,R2,5.0,3.0
+Open,sub016,neuRoSliCCe MIP,R3,0.0,1.0
+Open,sub016,neuRoSliCCe multiMIP,R1,3.0,3.0
+Open,sub016,neuRoSliCCe multiMIP,R2,5.0,4.0
+Open,sub016,neuRoSliCCe multiMIP,R3,4.0,4.0
+Secret,au70,ADAR_LAB SwinUNETR,R1,3.0,3.0
+Secret,au70,ADAR_LAB SwinUNETR,R2,4.0,2.0
+Secret,au70,ADAR_LAB SwinUNETR,R3,4.0,3.0
+Secret,au70,ADAR_LAB TriUNet,R1,3.0,4.0
+Secret,au70,ADAR_LAB TriUNet,R2,4.0,4.0
+Secret,au70,ADAR_LAB TriUNet,R3,4.0,3.0
+Secret,au70,ADAR_LAB UNesT,R1,1.0,2.0
+Secret,au70,ADAR_LAB UNesT,R2,3.0,2.0
+Secret,au70,ADAR_LAB UNesT,R3,2.0,2.0
+Secret,au70,ADAR_LAB nnUNet,R1,3.0,3.0
+Secret,au70,ADAR_LAB nnUNet,R2,4.0,4.0
+Secret,au70,ADAR_LAB nnUNet,R3,5.0,4.0
+Secret,au70,Baseline DS6,R1,3.0,4.0
+Secret,au70,Baseline DS6,R2,5.0,3.0
+Secret,au70,Baseline DS6,R3,4.0,3.0
+Secret,au70,Baseline UNet MSS,R1,4.0,4.0
+Secret,au70,Baseline UNet MSS,R2,5.0,3.0
+Secret,au70,Baseline UNet MSS,R3,4.0,3.0
+Secret,au70,Dolphins,R1,3.0,4.0
+Secret,au70,Dolphins,R2,5.0,5.0
+Secret,au70,Dolphins,R3,4.0,3.0
+Secret,au70,EURECOM-UNIANDES,R1,2.0,2.0
+Secret,au70,EURECOM-UNIANDES,R2,4.0,2.0
+Secret,au70,EURECOM-UNIANDES,R3,3.0,3.0
+Secret,au70,FunPixel,R1,3.0,3.0
+Secret,au70,FunPixel,R2,5.0,0.0
+Secret,au70,FunPixel,R3,1.0,1.0
+Secret,au70,Koala Manual,R1,4.0,0.0
+Secret,au70,Koala Manual,R2,2.0,0.0
+Secret,au70,Koala Manual,R3,0.0,0.0
+Secret,au70,Koala OM1,R1,3.0,4.0
+Secret,au70,Koala OM1,R2,5.0,2.0
+Secret,au70,Koala OM1,R3,0.0,0.0
+Secret,au70,Koala OM2,R1,4.0,3.0
+Secret,au70,Koala OM2,R2,5.0,4.0
+Secret,au70,Koala OM2,R3,2.0,1.0
+Secret,au70,LSGroup,R1,3.0,4.0
+Secret,au70,LSGroup,R2,5.0,5.0
+Secret,au70,LSGroup,R3,3.0,2.0
+Secret,au70,PBI Scrolling 2D UNet,R1,2.0,3.0
+Secret,au70,PBI Scrolling 2D UNet,R2,4.0,5.0
+Secret,au70,PBI Scrolling 2D UNet,R3,5.0,5.0
+Secret,au70,PBI nnUNet,R1,4.0,4.0
+Secret,au70,PBI nnUNet,R2,5.0,5.0
+Secret,au70,PBI nnUNet,R3,4.0,4.0
+Secret,au70,neuRoSliCCe DS6_MIP,R1,4.0,3.0
+Secret,au70,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Secret,au70,neuRoSliCCe DS6_MIP,R3,2.0,2.0
+Secret,au70,neuRoSliCCe MIP,R1,4.0,3.0
+Secret,au70,neuRoSliCCe MIP,R2,5.0,4.0
+Secret,au70,neuRoSliCCe MIP,R3,2.0,2.0
+Secret,au70,neuRoSliCCe multiMIP,R1,4.0,3.0
+Secret,au70,neuRoSliCCe multiMIP,R2,5.0,4.0
+Secret,au70,neuRoSliCCe multiMIP,R3,3.0,3.0
+Secret,kc73,ADAR_LAB SwinUNETR,R1,3.0,3.0
+Secret,kc73,ADAR_LAB SwinUNETR,R2,4.0,3.0
+Secret,kc73,ADAR_LAB SwinUNETR,R3,3.0,2.0
+Secret,kc73,ADAR_LAB TriUNet,R1,3.0,3.0
+Secret,kc73,ADAR_LAB TriUNet,R2,4.0,3.0
+Secret,kc73,ADAR_LAB TriUNet,R3,3.0,3.0
+Secret,kc73,ADAR_LAB UNesT,R1,1.0,2.0
+Secret,kc73,ADAR_LAB UNesT,R2,1.0,1.0
+Secret,kc73,ADAR_LAB UNesT,R3,2.0,1.0
+Secret,kc73,ADAR_LAB nnUNet,R1,3.0,3.0
+Secret,kc73,ADAR_LAB nnUNet,R2,5.0,3.0
+Secret,kc73,ADAR_LAB nnUNet,R3,3.0,2.0
+Secret,kc73,Baseline DS6,R1,3.0,4.0
+Secret,kc73,Baseline DS6,R2,5.0,4.0
+Secret,kc73,Baseline DS6,R3,4.0,3.0
+Secret,kc73,Baseline UNet MSS,R1,4.0,4.0
+Secret,kc73,Baseline UNet MSS,R2,5.0,4.0
+Secret,kc73,Baseline UNet MSS,R3,4.0,3.0
+Secret,kc73,Dolphins,R1,3.0,4.0
+Secret,kc73,Dolphins,R2,4.0,5.0
+Secret,kc73,Dolphins,R3,4.0,3.0
+Secret,kc73,EURECOM-UNIANDES,R1,3.0,3.0
+Secret,kc73,EURECOM-UNIANDES,R2,3.0,2.0
+Secret,kc73,EURECOM-UNIANDES,R3,3.0,2.0
+Secret,kc73,FunPixel,R1,3.0,2.0
+Secret,kc73,FunPixel,R2,5.0,1.0
+Secret,kc73,FunPixel,R3,1.0,2.0
+Secret,kc73,Koala Manual,R1,3.0,0.0
+Secret,kc73,Koala Manual,R2,3.0,0.0
+Secret,kc73,Koala Manual,R3,0.0,0.0
+Secret,kc73,Koala OM1,R1,3.0,2.0
+Secret,kc73,Koala OM1,R2,5.0,1.0
+Secret,kc73,Koala OM1,R3,0.0,0.0
+Secret,kc73,Koala OM2,R1,3.0,4.0
+Secret,kc73,Koala OM2,R2,5.0,4.0
+Secret,kc73,Koala OM2,R3,4.0,3.0
+Secret,kc73,LSGroup,R1,2.0,4.0
+Secret,kc73,LSGroup,R2,5.0,4.0
+Secret,kc73,LSGroup,R3,3.0,2.0
+Secret,kc73,PBI Scrolling 2D UNet,R1,2.0,3.0
+Secret,kc73,PBI Scrolling 2D UNet,R2,4.0,4.0
+Secret,kc73,PBI Scrolling 2D UNet,R3,4.0,3.0
+Secret,kc73,PBI nnUNet,R1,3.0,4.0
+Secret,kc73,PBI nnUNet,R2,4.0,5.0
+Secret,kc73,PBI nnUNet,R3,4.0,3.0
+Secret,kc73,neuRoSliCCe DS6_MIP,R1,3.0,5.0
+Secret,kc73,neuRoSliCCe DS6_MIP,R2,5.0,5.0
+Secret,kc73,neuRoSliCCe DS6_MIP,R3,2.0,2.0
+Secret,kc73,neuRoSliCCe MIP,R1,2.0,4.0
+Secret,kc73,neuRoSliCCe MIP,R2,5.0,4.0
+Secret,kc73,neuRoSliCCe MIP,R3,2.0,1.0
+Secret,kc73,neuRoSliCCe multiMIP,R1,3.0,4.0
+Secret,kc73,neuRoSliCCe multiMIP,R2,5.0,5.0
+Secret,kc73,neuRoSliCCe multiMIP,R3,3.0,3.0
+Secret,me21,ADAR_LAB SwinUNETR,R1,3.0,3.0
+Secret,me21,ADAR_LAB SwinUNETR,R2,4.0,2.0
+Secret,me21,ADAR_LAB SwinUNETR,R3,2.0,1.0
+Secret,me21,ADAR_LAB TriUNet,R1,3.0,3.0
+Secret,me21,ADAR_LAB TriUNet,R2,3.0,4.0
+Secret,me21,ADAR_LAB TriUNet,R3,3.0,2.0
+Secret,me21,ADAR_LAB UNesT,R1,3.0,4.0
+Secret,me21,ADAR_LAB UNesT,R2,1.0,1.0
+Secret,me21,ADAR_LAB UNesT,R3,2.0,1.0
+Secret,me21,ADAR_LAB nnUNet,R1,3.0,4.0
+Secret,me21,ADAR_LAB nnUNet,R2,4.0,3.0
+Secret,me21,ADAR_LAB nnUNet,R3,2.0,1.0
+Secret,me21,Baseline DS6,R1,4.0,4.0
+Secret,me21,Baseline DS6,R2,4.0,4.0
+Secret,me21,Baseline DS6,R3,3.0,2.0
+Secret,me21,Baseline UNet MSS,R1,4.0,4.0
+Secret,me21,Baseline UNet MSS,R2,5.0,4.0
+Secret,me21,Baseline UNet MSS,R3,3.0,2.0
+Secret,me21,Dolphins,R1,3.0,4.0
+Secret,me21,Dolphins,R2,4.0,4.0
+Secret,me21,Dolphins,R3,3.0,2.0
+Secret,me21,EURECOM-UNIANDES,R1,3.0,3.0
+Secret,me21,EURECOM-UNIANDES,R2,4.0,2.0
+Secret,me21,EURECOM-UNIANDES,R3,2.0,1.0
+Secret,me21,FunPixel,R1,3.0,1.0
+Secret,me21,FunPixel,R2,5.0,1.0
+Secret,me21,FunPixel,R3,1.0,0.0
+Secret,me21,Koala Manual,R1,3.0,5.0
+Secret,me21,Koala Manual,R2,3.0,0.0
+Secret,me21,Koala Manual,R3,0.0,0.0
+Secret,me21,Koala OM1,R1,3.0,2.0
+Secret,me21,Koala OM1,R2,4.0,4.0
+Secret,me21,Koala OM1,R3,1.0,1.0
+Secret,me21,Koala OM2,R1,2.0,5.0
+Secret,me21,Koala OM2,R2,4.0,5.0
+Secret,me21,Koala OM2,R3,4.0,3.0
+Secret,me21,LSGroup,R1,3.0,4.0
+Secret,me21,LSGroup,R2,4.0,5.0
+Secret,me21,LSGroup,R3,3.0,2.0
+Secret,me21,PBI Scrolling 2D UNet,R1,3.0,4.0
+Secret,me21,PBI Scrolling 2D UNet,R2,4.0,4.0
+Secret,me21,PBI Scrolling 2D UNet,R3,2.0,1.0
+Secret,me21,PBI nnUNet,R1,3.0,4.0
+Secret,me21,PBI nnUNet,R2,4.0,4.0
+Secret,me21,PBI nnUNet,R3,4.0,3.0
+Secret,me21,neuRoSliCCe DS6_MIP,R1,3.0,3.0
+Secret,me21,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Secret,me21,neuRoSliCCe DS6_MIP,R3,2.0,1.0
+Secret,me21,neuRoSliCCe MIP,R1,3.0,4.0
+Secret,me21,neuRoSliCCe MIP,R2,5.0,3.0
+Secret,me21,neuRoSliCCe MIP,R3,2.0,2.0
+Secret,me21,neuRoSliCCe multiMIP,R1,4.0,4.0
+Secret,me21,neuRoSliCCe multiMIP,R2,5.0,4.0
+Secret,me21,neuRoSliCCe multiMIP,R3,2.0,1.0
+Secret,mf79,ADAR_LAB SwinUNETR,R1,4.0,3.0
+Secret,mf79,ADAR_LAB SwinUNETR,R2,3.0,1.0
+Secret,mf79,ADAR_LAB SwinUNETR,R3,3.0,2.0
+Secret,mf79,ADAR_LAB TriUNet,R1,3.0,3.0
+Secret,mf79,ADAR_LAB TriUNet,R2,3.0,4.0
+Secret,mf79,ADAR_LAB TriUNet,R3,3.0,2.0
+Secret,mf79,ADAR_LAB UNesT,R1,2.0,1.0
+Secret,mf79,ADAR_LAB UNesT,R2,2.0,1.0
+Secret,mf79,ADAR_LAB UNesT,R3,2.0,2.0
+Secret,mf79,ADAR_LAB nnUNet,R1,3.0,3.0
+Secret,mf79,ADAR_LAB nnUNet,R2,3.0,3.0
+Secret,mf79,ADAR_LAB nnUNet,R3,3.0,3.0
+Secret,mf79,Baseline DS6,R1,3.0,3.0
+Secret,mf79,Baseline DS6,R2,4.0,4.0
+Secret,mf79,Baseline DS6,R3,4.0,3.0
+Secret,mf79,Baseline UNet MSS,R1,4.0,3.0
+Secret,mf79,Baseline UNet MSS,R2,5.0,4.0
+Secret,mf79,Baseline UNet MSS,R3,2.0,2.0
+Secret,mf79,Dolphins,R1,3.0,2.0
+Secret,mf79,Dolphins,R2,4.0,4.0
+Secret,mf79,Dolphins,R3,4.0,3.0
+Secret,mf79,EURECOM-UNIANDES,R1,3.0,3.0
+Secret,mf79,EURECOM-UNIANDES,R2,2.0,1.0
+Secret,mf79,EURECOM-UNIANDES,R3,3.0,2.0
+Secret,mf79,FunPixel,R1,2.0,0.0
+Secret,mf79,FunPixel,R2,5.0,0.0
+Secret,mf79,FunPixel,R3,0.0,0.0
+Secret,mf79,Koala Manual,R1,4.0,1.0
+Secret,mf79,Koala Manual,R2,3.0,0.0
+Secret,mf79,Koala Manual,R3,0.0,0.0
+Secret,mf79,Koala OM1,R1,2.0,1.0
+Secret,mf79,Koala OM1,R2,4.0,1.0
+Secret,mf79,Koala OM1,R3,0.0,0.0
+Secret,mf79,Koala OM2,R1,2.0,3.0
+Secret,mf79,Koala OM2,R2,4.0,3.0
+Secret,mf79,Koala OM2,R3,3.0,3.0
+Secret,mf79,LSGroup,R1,3.0,4.0
+Secret,mf79,LSGroup,R2,4.0,5.0
+Secret,mf79,LSGroup,R3,4.0,3.0
+Secret,mf79,PBI Scrolling 2D UNet,R1,3.0,3.0
+Secret,mf79,PBI Scrolling 2D UNet,R2,3.0,2.0
+Secret,mf79,PBI Scrolling 2D UNet,R3,4.0,3.0
+Secret,mf79,PBI nnUNet,R1,3.0,4.0
+Secret,mf79,PBI nnUNet,R2,4.0,4.0
+Secret,mf79,PBI nnUNet,R3,4.0,2.0
+Secret,mf79,neuRoSliCCe DS6_MIP,R1,4.0,3.0
+Secret,mf79,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Secret,mf79,neuRoSliCCe DS6_MIP,R3,2.0,1.0
+Secret,mf79,neuRoSliCCe MIP,R1,4.0,3.0
+Secret,mf79,neuRoSliCCe MIP,R2,5.0,4.0
+Secret,mf79,neuRoSliCCe MIP,R3,2.0,1.0
+Secret,mf79,neuRoSliCCe multiMIP,R1,3.0,4.0
+Secret,mf79,neuRoSliCCe multiMIP,R2,5.0,4.0
+Secret,mf79,neuRoSliCCe multiMIP,R3,4.0,2.0
+Secret,nv85,ADAR_LAB SwinUNETR,R1,2.0,2.0
+Secret,nv85,ADAR_LAB SwinUNETR,R2,3.0,2.0
+Secret,nv85,ADAR_LAB SwinUNETR,R3,2.0,2.0
+Secret,nv85,ADAR_LAB TriUNet,R1,2.0,3.0
+Secret,nv85,ADAR_LAB TriUNet,R2,3.0,3.0
+Secret,nv85,ADAR_LAB TriUNet,R3,3.0,2.0
+Secret,nv85,ADAR_LAB UNesT,R1,2.0,2.0
+Secret,nv85,ADAR_LAB UNesT,R2,0.0,1.0
+Secret,nv85,ADAR_LAB UNesT,R3,0.0,2.0
+Secret,nv85,ADAR_LAB nnUNet,R1,3.0,2.0
+Secret,nv85,ADAR_LAB nnUNet,R2,3.0,3.0
+Secret,nv85,ADAR_LAB nnUNet,R3,3.0,2.0
+Secret,nv85,Baseline DS6,R1,3.0,3.0
+Secret,nv85,Baseline DS6,R2,3.0,4.0
+Secret,nv85,Baseline DS6,R3,4.0,3.0
+Secret,nv85,Baseline UNet MSS,R1,2.0,4.0
+Secret,nv85,Baseline UNet MSS,R2,4.0,4.0
+Secret,nv85,Baseline UNet MSS,R3,5.0,4.0
+Secret,nv85,Dolphins,R1,2.0,3.0
+Secret,nv85,Dolphins,R2,3.0,4.0
+Secret,nv85,Dolphins,R3,5.0,4.0
+Secret,nv85,EURECOM-UNIANDES,R1,2.0,3.0
+Secret,nv85,EURECOM-UNIANDES,R2,3.0,2.0
+Secret,nv85,EURECOM-UNIANDES,R3,3.0,2.0
+Secret,nv85,FunPixel,R1,2.0,1.0
+Secret,nv85,FunPixel,R2,5.0,0.0
+Secret,nv85,FunPixel,R3,0.0,0.0
+Secret,nv85,Koala Manual,R1,3.0,3.0
+Secret,nv85,Koala Manual,R2,5.0,2.0
+Secret,nv85,Koala Manual,R3,1.0,0.0
+Secret,nv85,Koala OM1,R1,3.0,3.0
+Secret,nv85,Koala OM1,R2,5.0,2.0
+Secret,nv85,Koala OM1,R3,2.0,1.0
+Secret,nv85,Koala OM2,R1,3.0,3.0
+Secret,nv85,Koala OM2,R2,3.0,3.0
+Secret,nv85,Koala OM2,R3,3.0,3.0
+Secret,nv85,LSGroup,R1,1.0,3.0
+Secret,nv85,LSGroup,R2,4.0,5.0
+Secret,nv85,LSGroup,R3,4.0,3.0
+Secret,nv85,PBI Scrolling 2D UNet,R1,2.0,3.0
+Secret,nv85,PBI Scrolling 2D UNet,R2,2.0,3.0
+Secret,nv85,PBI Scrolling 2D UNet,R3,4.0,3.0
+Secret,nv85,PBI nnUNet,R1,2.0,4.0
+Secret,nv85,PBI nnUNet,R2,3.0,4.0
+Secret,nv85,PBI nnUNet,R3,4.0,3.0
+Secret,nv85,neuRoSliCCe DS6_MIP,R1,2.0,3.0
+Secret,nv85,neuRoSliCCe DS6_MIP,R2,4.0,4.0
+Secret,nv85,neuRoSliCCe DS6_MIP,R3,3.0,2.0
+Secret,nv85,neuRoSliCCe MIP,R1,2.0,3.0
+Secret,nv85,neuRoSliCCe MIP,R2,4.0,3.0
+Secret,nv85,neuRoSliCCe MIP,R3,2.0,2.0
+Secret,nv85,neuRoSliCCe multiMIP,R1,2.0,3.0
+Secret,nv85,neuRoSliCCe multiMIP,R2,4.0,4.0
+Secret,nv85,neuRoSliCCe multiMIP,R3,3.0,2.0
+Secret,pa30,ADAR_LAB SwinUNETR,R1,3.0,3.0
+Secret,pa30,ADAR_LAB SwinUNETR,R2,3.0,2.0
+Secret,pa30,ADAR_LAB SwinUNETR,R3,3.0,3.0
+Secret,pa30,ADAR_LAB TriUNet,R1,3.0,3.0
+Secret,pa30,ADAR_LAB TriUNet,R2,4.0,4.0
+Secret,pa30,ADAR_LAB TriUNet,R3,4.0,3.0
+Secret,pa30,ADAR_LAB UNesT,R1,2.0,2.0
+Secret,pa30,ADAR_LAB UNesT,R2,1.0,1.0
+Secret,pa30,ADAR_LAB UNesT,R3,1.0,2.0
+Secret,pa30,ADAR_LAB nnUNet,R1,3.0,3.0
+Secret,pa30,ADAR_LAB nnUNet,R2,4.0,4.0
+Secret,pa30,ADAR_LAB nnUNet,R3,2.0,1.0
+Secret,pa30,Baseline DS6,R1,3.0,3.0
+Secret,pa30,Baseline DS6,R2,4.0,4.0
+Secret,pa30,Baseline DS6,R3,2.0,1.0
+Secret,pa30,Baseline UNet MSS,R1,4.0,3.0
+Secret,pa30,Baseline UNet MSS,R2,5.0,4.0
+Secret,pa30,Baseline UNet MSS,R3,3.0,2.0
+Secret,pa30,Dolphins,R1,3.0,3.0
+Secret,pa30,Dolphins,R2,5.0,4.0
+Secret,pa30,Dolphins,R3,2.0,1.0
+Secret,pa30,EURECOM-UNIANDES,R1,2.0,2.0
+Secret,pa30,EURECOM-UNIANDES,R2,3.0,1.0
+Secret,pa30,EURECOM-UNIANDES,R3,2.0,2.0
+Secret,pa30,FunPixel,R1,4.0,1.0
+Secret,pa30,FunPixel,R2,4.0,0.0
+Secret,pa30,FunPixel,R3,0.0,0.0
+Secret,pa30,Koala Manual,R1,3.0,0.0
+Secret,pa30,Koala Manual,R2,5.0,0.0
+Secret,pa30,Koala Manual,R3,0.0,0.0
+Secret,pa30,Koala OM1,R1,4.0,0.0
+Secret,pa30,Koala OM1,R2,5.0,0.0
+Secret,pa30,Koala OM1,R3,0.0,0.0
+Secret,pa30,Koala OM2,R1,4.0,4.0
+Secret,pa30,Koala OM2,R2,5.0,4.0
+Secret,pa30,Koala OM2,R3,2.0,2.0
+Secret,pa30,LSGroup,R1,3.0,3.0
+Secret,pa30,LSGroup,R2,5.0,5.0
+Secret,pa30,LSGroup,R3,4.0,3.0
+Secret,pa30,PBI Scrolling 2D UNet,R1,3.0,4.0
+Secret,pa30,PBI Scrolling 2D UNet,R2,3.0,4.0
+Secret,pa30,PBI Scrolling 2D UNet,R3,3.0,2.0
+Secret,pa30,PBI nnUNet,R1,3.0,3.0
+Secret,pa30,PBI nnUNet,R2,4.0,4.0
+Secret,pa30,PBI nnUNet,R3,3.0,3.0
+Secret,pa30,neuRoSliCCe DS6_MIP,R1,4.0,3.0
+Secret,pa30,neuRoSliCCe DS6_MIP,R2,5.0,3.0
+Secret,pa30,neuRoSliCCe DS6_MIP,R3,2.0,3.0
+Secret,pa30,neuRoSliCCe MIP,R1,4.0,3.0
+Secret,pa30,neuRoSliCCe MIP,R2,5.0,3.0
+Secret,pa30,neuRoSliCCe MIP,R3,2.0,2.0
+Secret,pa30,neuRoSliCCe multiMIP,R1,3.0,3.0
+Secret,pa30,neuRoSliCCe multiMIP,R2,5.0,4.0
+Secret,pa30,neuRoSliCCe multiMIP,R3,2.0,2.0
+Secret,sc17,ADAR_LAB SwinUNETR,R1,3.0,2.0
+Secret,sc17,ADAR_LAB SwinUNETR,R2,4.0,3.0
+Secret,sc17,ADAR_LAB SwinUNETR,R3,2.0,1.0
+Secret,sc17,ADAR_LAB TriUNet,R1,3.0,3.0
+Secret,sc17,ADAR_LAB TriUNet,R2,4.0,4.0
+Secret,sc17,ADAR_LAB TriUNet,R3,3.0,2.0
+Secret,sc17,ADAR_LAB UNesT,R1,1.0,1.0
+Secret,sc17,ADAR_LAB UNesT,R2,2.0,1.0
+Secret,sc17,ADAR_LAB UNesT,R3,1.0,0.0
+Secret,sc17,ADAR_LAB nnUNet,R1,3.0,3.0
+Secret,sc17,ADAR_LAB nnUNet,R2,4.0,3.0
+Secret,sc17,ADAR_LAB nnUNet,R3,2.0,1.0
+Secret,sc17,Baseline DS6,R1,3.0,3.0
+Secret,sc17,Baseline DS6,R2,5.0,5.0
+Secret,sc17,Baseline DS6,R3,3.0,4.0
+Secret,sc17,Baseline UNet MSS,R1,3.0,3.0
+Secret,sc17,Baseline UNet MSS,R2,5.0,5.0
+Secret,sc17,Baseline UNet MSS,R3,4.0,3.0
+Secret,sc17,Dolphins,R1,4.0,3.0
+Secret,sc17,Dolphins,R2,4.0,5.0
+Secret,sc17,Dolphins,R3,4.0,4.0
+Secret,sc17,EURECOM-UNIANDES,R1,3.0,2.0
+Secret,sc17,EURECOM-UNIANDES,R2,3.0,3.0
+Secret,sc17,EURECOM-UNIANDES,R3,2.0,1.0
+Secret,sc17,FunPixel,R1,3.0,1.0
+Secret,sc17,FunPixel,R2,4.0,0.0
+Secret,sc17,FunPixel,R3,0.0,0.0
+Secret,sc17,Koala Manual,R1,4.0,1.0
+Secret,sc17,Koala Manual,R2,5.0,0.0
+Secret,sc17,Koala Manual,R3,0.0,0.0
+Secret,sc17,Koala OM1,R1,4.0,1.0
+Secret,sc17,Koala OM1,R2,5.0,1.0
+Secret,sc17,Koala OM1,R3,0.0,0.0
+Secret,sc17,Koala OM2,R1,3.0,3.0
+Secret,sc17,Koala OM2,R2,4.0,4.0
+Secret,sc17,Koala OM2,R3,3.0,3.0
+Secret,sc17,LSGroup,R1,3.0,3.0
+Secret,sc17,LSGroup,R2,4.0,5.0
+Secret,sc17,LSGroup,R3,3.0,3.0
+Secret,sc17,PBI Scrolling 2D UNet,R1,3.0,3.0
+Secret,sc17,PBI Scrolling 2D UNet,R2,4.0,2.0
+Secret,sc17,PBI Scrolling 2D UNet,R3,3.0,4.0
+Secret,sc17,PBI nnUNet,R1,3.0,3.0
+Secret,sc17,PBI nnUNet,R2,4.0,5.0
+Secret,sc17,PBI nnUNet,R3,4.0,4.0
+Secret,sc17,neuRoSliCCe DS6_MIP,R1,4.0,3.0
+Secret,sc17,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Secret,sc17,neuRoSliCCe DS6_MIP,R3,2.0,1.0
+Secret,sc17,neuRoSliCCe MIP,R1,3.0,3.0
+Secret,sc17,neuRoSliCCe MIP,R2,5.0,4.0
+Secret,sc17,neuRoSliCCe MIP,R3,1.0,1.0
+Secret,sc17,neuRoSliCCe multiMIP,R1,3.0,3.0
+Secret,sc17,neuRoSliCCe multiMIP,R2,4.0,5.0
+Secret,sc17,neuRoSliCCe multiMIP,R3,2.0,2.0
+Secret,um68,ADAR_LAB SwinUNETR,R1,3.0,2.0
+Secret,um68,ADAR_LAB SwinUNETR,R2,4.0,2.0
+Secret,um68,ADAR_LAB SwinUNETR,R3,2.0,2.0
+Secret,um68,ADAR_LAB TriUNet,R1,3.0,2.0
+Secret,um68,ADAR_LAB TriUNet,R2,4.0,4.0
+Secret,um68,ADAR_LAB TriUNet,R3,1.0,0.0
+Secret,um68,ADAR_LAB UNesT,R1,3.0,3.0
+Secret,um68,ADAR_LAB UNesT,R2,1.0,2.0
+Secret,um68,ADAR_LAB UNesT,R3,1.0,1.0
+Secret,um68,ADAR_LAB nnUNet,R1,4.0,3.0
+Secret,um68,ADAR_LAB nnUNet,R2,4.0,4.0
+Secret,um68,ADAR_LAB nnUNet,R3,3.0,3.0
+Secret,um68,Baseline DS6,R1,4.0,4.0
+Secret,um68,Baseline DS6,R2,4.0,4.0
+Secret,um68,Baseline DS6,R3,3.0,3.0
+Secret,um68,Baseline UNet MSS,R1,4.0,2.0
+Secret,um68,Baseline UNet MSS,R2,5.0,4.0
+Secret,um68,Baseline UNet MSS,R3,2.0,1.0
+Secret,um68,Dolphins,R1,4.0,3.0
+Secret,um68,Dolphins,R2,4.0,4.0
+Secret,um68,Dolphins,R3,3.0,2.0
+Secret,um68,EURECOM-UNIANDES,R1,4.0,3.0
+Secret,um68,EURECOM-UNIANDES,R2,3.0,2.0
+Secret,um68,EURECOM-UNIANDES,R3,2.0,1.0
+Secret,um68,FunPixel,R1,4.0,2.0
+Secret,um68,FunPixel,R2,5.0,0.0
+Secret,um68,FunPixel,R3,0.0,0.0
+Secret,um68,Koala Manual,R1,5.0,1.0
+Secret,um68,Koala Manual,R2,5.0,0.0
+Secret,um68,Koala Manual,R3,0.0,0.0
+Secret,um68,Koala OM1,R1,4.0,2.0
+Secret,um68,Koala OM1,R2,5.0,1.0
+Secret,um68,Koala OM1,R3,0.0,0.0
+Secret,um68,Koala OM2,R1,3.0,4.0
+Secret,um68,Koala OM2,R2,4.0,4.0
+Secret,um68,Koala OM2,R3,3.0,2.0
+Secret,um68,LSGroup,R1,3.0,3.0
+Secret,um68,LSGroup,R2,4.0,5.0
+Secret,um68,LSGroup,R3,1.0,1.0
+Secret,um68,PBI Scrolling 2D UNet,R1,4.0,3.0
+Secret,um68,PBI Scrolling 2D UNet,R2,4.0,3.0
+Secret,um68,PBI Scrolling 2D UNet,R3,3.0,2.0
+Secret,um68,PBI nnUNet,R1,4.0,3.0
+Secret,um68,PBI nnUNet,R2,4.0,4.0
+Secret,um68,PBI nnUNet,R3,2.0,2.0
+Secret,um68,neuRoSliCCe DS6_MIP,R1,4.0,2.0
+Secret,um68,neuRoSliCCe DS6_MIP,R2,5.0,5.0
+Secret,um68,neuRoSliCCe DS6_MIP,R3,1.0,1.0
+Secret,um68,neuRoSliCCe MIP,R1,4.0,2.0
+Secret,um68,neuRoSliCCe MIP,R2,5.0,3.0
+Secret,um68,neuRoSliCCe MIP,R3,0.0,0.0
+Secret,um68,neuRoSliCCe multiMIP,R1,4.0,3.0
+Secret,um68,neuRoSliCCe multiMIP,R2,5.0,4.0
+Secret,um68,neuRoSliCCe multiMIP,R3,2.0,2.0
+Secret,vk04,ADAR_LAB SwinUNETR,R1,3.0,2.0
+Secret,vk04,ADAR_LAB SwinUNETR,R2,3.0,2.0
+Secret,vk04,ADAR_LAB SwinUNETR,R3,2.0,1.0
+Secret,vk04,ADAR_LAB TriUNet,R1,3.0,3.0
+Secret,vk04,ADAR_LAB TriUNet,R2,4.0,3.0
+Secret,vk04,ADAR_LAB TriUNet,R3,1.0,1.0
+Secret,vk04,ADAR_LAB UNesT,R1,3.0,2.0
+Secret,vk04,ADAR_LAB UNesT,R2,2.0,0.0
+Secret,vk04,ADAR_LAB UNesT,R3,2.0,1.0
+Secret,vk04,ADAR_LAB nnUNet,R1,4.0,3.0
+Secret,vk04,ADAR_LAB nnUNet,R2,3.0,3.0
+Secret,vk04,ADAR_LAB nnUNet,R3,1.0,1.0
+Secret,vk04,Baseline DS6,R1,4.0,3.0
+Secret,vk04,Baseline DS6,R2,5.0,4.0
+Secret,vk04,Baseline DS6,R3,2.0,1.0
+Secret,vk04,Baseline UNet MSS,R1,4.0,2.0
+Secret,vk04,Baseline UNet MSS,R2,5.0,4.0
+Secret,vk04,Baseline UNet MSS,R3,2.0,1.0
+Secret,vk04,Dolphins,R1,3.0,3.0
+Secret,vk04,Dolphins,R2,4.0,4.0
+Secret,vk04,Dolphins,R3,2.0,2.0
+Secret,vk04,EURECOM-UNIANDES,R1,3.0,2.0
+Secret,vk04,EURECOM-UNIANDES,R2,3.0,2.0
+Secret,vk04,EURECOM-UNIANDES,R3,1.0,1.0
+Secret,vk04,FunPixel,R1,3.0,1.0
+Secret,vk04,FunPixel,R2,4.0,0.0
+Secret,vk04,FunPixel,R3,0.0,0.0
+Secret,vk04,Koala Manual,R1,4.0,0.0
+Secret,vk04,Koala Manual,R2,5.0,0.0
+Secret,vk04,Koala Manual,R3,0.0,0.0
+Secret,vk04,Koala OM1,R1,3.0,2.0
+Secret,vk04,Koala OM1,R2,5.0,2.0
+Secret,vk04,Koala OM1,R3,0.0,0.0
+Secret,vk04,Koala OM2,R1,4.0,4.0
+Secret,vk04,Koala OM2,R2,4.0,5.0
+Secret,vk04,Koala OM2,R3,3.0,1.0
+Secret,vk04,LSGroup,R1,3.0,3.0
+Secret,vk04,LSGroup,R2,4.0,5.0
+Secret,vk04,LSGroup,R3,1.0,1.0
+Secret,vk04,PBI Scrolling 2D UNet,R1,4.0,2.0
+Secret,vk04,PBI Scrolling 2D UNet,R2,3.0,2.0
+Secret,vk04,PBI Scrolling 2D UNet,R3,1.0,1.0
+Secret,vk04,PBI nnUNet,R1,3.0,3.0
+Secret,vk04,PBI nnUNet,R2,4.0,4.0
+Secret,vk04,PBI nnUNet,R3,2.0,1.0
+Secret,vk04,neuRoSliCCe DS6_MIP,R1,4.0,3.0
+Secret,vk04,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Secret,vk04,neuRoSliCCe DS6_MIP,R3,1.0,1.0
+Secret,vk04,neuRoSliCCe MIP,R1,4.0,3.0
+Secret,vk04,neuRoSliCCe MIP,R2,5.0,3.0
+Secret,vk04,neuRoSliCCe MIP,R3,1.0,1.0
+Secret,vk04,neuRoSliCCe multiMIP,R1,4.0,3.0
+Secret,vk04,neuRoSliCCe multiMIP,R2,5.0,4.0
+Secret,vk04,neuRoSliCCe multiMIP,R3,3.0,1.0
+Secret,ww25,ADAR_LAB SwinUNETR,R1,3.0,2.0
+Secret,ww25,ADAR_LAB SwinUNETR,R2,3.0,2.0
+Secret,ww25,ADAR_LAB SwinUNETR,R3,3.0,3.0
+Secret,ww25,ADAR_LAB TriUNet,R1,3.0,3.0
+Secret,ww25,ADAR_LAB TriUNet,R2,4.0,3.0
+Secret,ww25,ADAR_LAB TriUNet,R3,3.0,1.0
+Secret,ww25,ADAR_LAB UNesT,R1,2.0,2.0
+Secret,ww25,ADAR_LAB UNesT,R2,1.0,1.0
+Secret,ww25,ADAR_LAB UNesT,R3,1.0,1.0
+Secret,ww25,ADAR_LAB nnUNet,R1,3.0,3.0
+Secret,ww25,ADAR_LAB nnUNet,R2,4.0,4.0
+Secret,ww25,ADAR_LAB nnUNet,R3,2.0,2.0
+Secret,ww25,Baseline DS6,R1,4.0,3.0
+Secret,ww25,Baseline DS6,R2,5.0,4.0
+Secret,ww25,Baseline DS6,R3,1.0,2.0
+Secret,ww25,Baseline UNet MSS,R1,4.0,3.0
+Secret,ww25,Baseline UNet MSS,R2,5.0,4.0
+Secret,ww25,Baseline UNet MSS,R3,2.0,2.0
+Secret,ww25,Dolphins,R1,3.0,4.0
+Secret,ww25,Dolphins,R2,4.0,4.0
+Secret,ww25,Dolphins,R3,2.0,2.0
+Secret,ww25,EURECOM-UNIANDES,R1,3.0,2.0
+Secret,ww25,EURECOM-UNIANDES,R2,3.0,2.0
+Secret,ww25,EURECOM-UNIANDES,R3,3.0,2.0
+Secret,ww25,FunPixel,R1,4.0,2.0
+Secret,ww25,FunPixel,R2,4.0,1.0
+Secret,ww25,FunPixel,R3,1.0,1.0
+Secret,ww25,Koala Manual,R1,5.0,1.0
+Secret,ww25,Koala Manual,R2,5.0,0.0
+Secret,ww25,Koala Manual,R3,0.0,0.0
+Secret,ww25,Koala OM1,R1,3.0,2.0
+Secret,ww25,Koala OM1,R2,3.0,2.0
+Secret,ww25,Koala OM1,R3,2.0,0.0
+Secret,ww25,Koala OM2,R1,3.0,3.0
+Secret,ww25,Koala OM2,R2,5.0,3.0
+Secret,ww25,Koala OM2,R3,3.0,2.0
+Secret,ww25,LSGroup,R1,3.0,3.0
+Secret,ww25,LSGroup,R2,4.0,4.0
+Secret,ww25,LSGroup,R3,3.0,2.0
+Secret,ww25,PBI Scrolling 2D UNet,R1,3.0,3.0
+Secret,ww25,PBI Scrolling 2D UNet,R2,3.0,3.0
+Secret,ww25,PBI Scrolling 2D UNet,R3,1.0,1.0
+Secret,ww25,PBI nnUNet,R1,3.0,3.0
+Secret,ww25,PBI nnUNet,R2,4.0,4.0
+Secret,ww25,PBI nnUNet,R3,3.0,3.0
+Secret,ww25,neuRoSliCCe DS6_MIP,R1,4.0,3.0
+Secret,ww25,neuRoSliCCe DS6_MIP,R2,5.0,4.0
+Secret,ww25,neuRoSliCCe DS6_MIP,R3,3.0,2.0
+Secret,ww25,neuRoSliCCe MIP,R1,4.0,3.0
+Secret,ww25,neuRoSliCCe MIP,R2,5.0,4.0
+Secret,ww25,neuRoSliCCe MIP,R3,2.0,1.0
+Secret,ww25,neuRoSliCCe multiMIP,R1,3.0,3.0
+Secret,ww25,neuRoSliCCe multiMIP,R2,5.0,4.0
+Secret,ww25,neuRoSliCCe multiMIP,R3,2.0,2.0
+Secret,xi27,ADAR_LAB SwinUNETR,R1,3.0,2.0
+Secret,xi27,ADAR_LAB SwinUNETR,R2,3.0,2.0
+Secret,xi27,ADAR_LAB SwinUNETR,R3,3.0,2.0
+Secret,xi27,ADAR_LAB TriUNet,R1,3.0,3.0
+Secret,xi27,ADAR_LAB TriUNet,R2,3.0,4.0
+Secret,xi27,ADAR_LAB TriUNet,R3,2.0,1.0
+Secret,xi27,ADAR_LAB UNesT,R1,3.0,2.0
+Secret,xi27,ADAR_LAB UNesT,R2,1.0,1.0
+Secret,xi27,ADAR_LAB UNesT,R3,3.0,2.0
+Secret,xi27,ADAR_LAB nnUNet,R1,3.0,3.0
+Secret,xi27,ADAR_LAB nnUNet,R2,4.0,3.0
+Secret,xi27,ADAR_LAB nnUNet,R3,3.0,2.0
+Secret,xi27,Baseline DS6,R1,3.0,3.0
+Secret,xi27,Baseline DS6,R2,4.0,3.0
+Secret,xi27,Baseline DS6,R3,3.0,2.0
+Secret,xi27,Baseline UNet MSS,R1,3.0,3.0
+Secret,xi27,Baseline UNet MSS,R2,5.0,4.0
+Secret,xi27,Baseline UNet MSS,R3,3.0,3.0
+Secret,xi27,Dolphins,R1,3.0,3.0
+Secret,xi27,Dolphins,R2,3.0,4.0
+Secret,xi27,Dolphins,R3,2.0,3.0
+Secret,xi27,EURECOM-UNIANDES,R1,3.0,2.0
+Secret,xi27,EURECOM-UNIANDES,R2,3.0,2.0
+Secret,xi27,EURECOM-UNIANDES,R3,3.0,2.0
+Secret,xi27,FunPixel,R1,3.0,1.0
+Secret,xi27,FunPixel,R2,4.0,1.0
+Secret,xi27,FunPixel,R3,1.0,1.0
+Secret,xi27,Koala Manual,R1,4.0,2.0
+Secret,xi27,Koala Manual,R2,5.0,1.0
+Secret,xi27,Koala Manual,R3,0.0,0.0
+Secret,xi27,Koala OM1,R1,3.0,2.0
+Secret,xi27,Koala OM1,R2,4.0,3.0
+Secret,xi27,Koala OM1,R3,1.0,1.0
+Secret,xi27,Koala OM2,R1,3.0,3.0
+Secret,xi27,Koala OM2,R2,3.0,3.0
+Secret,xi27,Koala OM2,R3,3.0,3.0
+Secret,xi27,LSGroup,R1,3.0,3.0
+Secret,xi27,LSGroup,R2,5.0,5.0
+Secret,xi27,LSGroup,R3,1.0,2.0
+Secret,xi27,PBI Scrolling 2D UNet,R1,3.0,2.0
+Secret,xi27,PBI Scrolling 2D UNet,R2,4.0,2.0
+Secret,xi27,PBI Scrolling 2D UNet,R3,3.0,3.0
+Secret,xi27,PBI nnUNet,R1,3.0,3.0
+Secret,xi27,PBI nnUNet,R2,4.0,5.0
+Secret,xi27,PBI nnUNet,R3,3.0,4.0
+Secret,xi27,neuRoSliCCe DS6_MIP,R1,3.0,3.0
+Secret,xi27,neuRoSliCCe DS6_MIP,R2,4.0,4.0
+Secret,xi27,neuRoSliCCe DS6_MIP,R3,1.0,1.0
+Secret,xi27,neuRoSliCCe MIP,R1,3.0,3.0
+Secret,xi27,neuRoSliCCe MIP,R2,4.0,3.0
+Secret,xi27,neuRoSliCCe MIP,R3,1.0,1.0
+Secret,xi27,neuRoSliCCe multiMIP,R1,3.0,3.0
+Secret,xi27,neuRoSliCCe multiMIP,R2,4.0,4.0
+Secret,xi27,neuRoSliCCe multiMIP,R3,3.0,3.0
+Secret,yv98,Baseline DS6,R1,3.0,3.0
+Secret,yv98,Baseline DS6,R2,2.0,4.0
+Secret,yv98,Baseline DS6,R3,4.0,4.0
+Secret,yv98,Baseline UNet MSS,R1,2.0,3.0
+Secret,yv98,Baseline UNet MSS,R2,1.0,4.0
+Secret,yv98,Baseline UNet MSS,R3,2.0,2.0
+Secret,yv98,EURECOM-UNIANDES,R1,4.0,2.0
+Secret,yv98,EURECOM-UNIANDES,R2,4.0,3.0
+Secret,yv98,EURECOM-UNIANDES,R3,3.0,2.0
+Secret,yv98,FunPixel,R1,,0.0
+Secret,yv98,FunPixel,R2,5.0,0.0
+Secret,yv98,FunPixel,R3,0.0,0.0
+Secret,yv98,neuRoSliCCe DS6_MIP,R1,2.0,3.0
+Secret,yv98,neuRoSliCCe DS6_MIP,R2,1.0,4.0
+Secret,yv98,neuRoSliCCe DS6_MIP,R3,2.0,1.0
+Secret,yv98,neuRoSliCCe MIP,R1,2.0,3.0
+Secret,yv98,neuRoSliCCe MIP,R2,0.0,4.0
+Secret,yv98,neuRoSliCCe MIP,R3,1.0,1.0
+Secret,yv98,neuRoSliCCe multiMIP,R1,2.0,3.0
+Secret,yv98,neuRoSliCCe multiMIP,R2,1.0,4.0
+Secret,yv98,neuRoSliCCe multiMIP,R3,3.0,3.0

@@ -52,7 +52,8 @@ class PipelineConfig:
     random_seed: int = 0
     method_order: list[str] = field(default_factory=list)  # display order in plots; default: baselines first
     percase_csv: Path | None = None       # use this metrics CSV instead of out_dir/metrics_percase.csv
-    expert_ratings: Path | None = None    # optional CSV: Dataset, Method, one column per rating criterion
+    expert_ratings: Path | None = None    # optional CSV of median ratings or of individual ratings
+    expert_rating_gate: dict[str, str] = field(default_factory=dict)  # e.g. {Q1: Q2}: Q1 = 0 where Q2 = 0
 
 
 def safe_name(name: str) -> str:
@@ -98,4 +99,5 @@ def load_config(path: str | Path) -> PipelineConfig:
         method_order=raw.get("method_order") or [],
         percase_csv=optional_path("percase_csv"),
         expert_ratings=optional_path("expert_ratings"),
+        expert_rating_gate=raw.get("expert_rating_gate") or {},
     )

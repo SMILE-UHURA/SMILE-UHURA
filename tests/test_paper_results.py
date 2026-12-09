@@ -17,11 +17,12 @@ import pytest
 from smile_uhura.config import load_config
 from smile_uhura.metric_sets import metric_set
 from smile_uhura.stats import (complementarity_vs_primary, discriminative_power,
-                               expert_correlation, pivot, redundancy, wilcoxon_vs_baseline)
+                               expert_correlation, pivot, redundancy, summarise_ratings,
+                               wilcoxon_vs_baseline)
 
 ROOT = Path(__file__).resolve().parents[1]
 PERCASE = ROOT / "paper_results" / "metrics_percase.csv"
-RATINGS = ROOT / "paper_results" / "expert_ratings.csv"
+RATINGS = ROOT / "paper_results" / "expert_ratings_per_volume.csv"
 
 
 @pytest.fixture(scope="module")
@@ -70,17 +71,51 @@ def test_ranking_agreement_with_dice(df):
     assert round(rho["NSD_1vox"], 3) == 0.970
 
 
-def test_expert_correlation(df):
-    ratings = pd.read_csv(RATINGS)
+def _expert_table(df, volumes):
+    ratings = summarise_ratings(pd.read_csv(RATINGS), volumes, gate={"Q1": "Q2"})
     e = expert_correlation(df, ratings, metric_set("consolidated"))
-    rho = e.pivot_table(index="metric", columns=["dataset", "criterion"], values="rho").round(3)
-    # Table "metric_expert_correlation" in the manuscript
+    return (e.pivot_table(index="metric", columns=["dataset", "criterion"], values="rho").round(3),
+            e.pivot_table(index="metric", columns=["dataset", "criterion"], values="p_holm").round(3))
+
+
+def test_expert_correlation_reference_volumes(df):
+    # Table A.21: the 11 rated volumes that have a reference segmentation
+    rho, p = _expert_table(df, set(zip(df["Dataset"], df["Case"])))
+    assert list(rho.loc["Dice"]) == [0.086, 0.581, 0.594, 0.825]
+    assert list(rho.loc["bAVD"]) == [0.085, 0.596, 0.768, 0.902]
+    assert list(rho.loc["clDice"]) == [0.211, 0.633, 0.774, 0.951]
+    assert list(rho.loc["clPrecision"]) == [-0.003, 0.537, 0.824, 0.891]
+    assert list(rho.loc["clRecall_r_le1"]) == [0.559, 0.069, -0.059, -0.203]
+    assert list(rho.loc["BranchRecall_50"]) == [0.587, 0.278, -0.301, -0.122]
+    assert list(rho.loc["BettiErr1"]) == [0.227, 0.744, 0.790, 0.964]
+    assert p.loc["BranchRecall_50", ("Open", "Q1")] == 0.073
+
+
+def test_expert_correlation_all_rated_volumes(df):
+    # Table A.22: all 17 fully rated volumes (6 Open, 11 Secret)
+    rho, p = _expert_table(df, None)
     assert list(rho.loc["Dice"]) == [0.138, 0.563, 0.625, 0.766]
     assert list(rho.loc["bAVD"]) == [0.118, 0.561, 0.706, 0.915]
     assert list(rho.loc["clDice"]) == [0.242, 0.608, 0.807, 0.912]
     assert list(rho.loc["clPrecision"]) == [0.084, 0.488, 0.741, 0.970]
     assert list(rho.loc["clRecall_r_le1"]) == [0.547, 0.088, -0.027, -0.302]
     assert list(rho.loc["BranchRecall_50"]) == [0.618, 0.285, -0.272, -0.156]
+    assert list(rho.loc["BettiErr1"]) == [0.259, 0.733, 0.775, 0.948]
+    assert p.loc["BranchRecall_50", ("Open", "Q1")] == 0.044
+
+
+def test_reference_sensitivity_tables(tmp_path):
+    # Appendix E tables, from the published per-case sensitivity results
+    import subprocess
+    import sys
+
+    script = ROOT / "scripts" / "reference_sensitivity" / "analyse.py"
+    subprocess.run([sys.executable, str(script), "--out", str(tmp_path)], check=True,
+                   capture_output=True)
+    main = (tmp_path / "tab_sens_main.tex").read_text(encoding="utf-8").splitlines()
+    assert main[0] == r"  Consensus-augmented ($\geq 9$/18) & 1.23 & 0.80 & 5 & 0.67 & 8 \\"
+    assert main[2] == r"  Dilated by one voxel & 1.99 & 0.56 & 9 & 0.28 & 12 \\"
+    assert main[3] == r"  Morphologically opened & 0.75 & 0.78 & 7 & 0.79 & 4 \\"
 
 
 def test_cases_sharing_an_id_across_datasets_stay_separate():
