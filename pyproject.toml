@@ -1,6 +1,6 @@
 [project]
 name = "smile-uhura"
-version = "1.0.0"
+version = "1.0.1"
 description = "Evaluation and plotting pipeline for 3D vessel segmentation, as used in the SMILE-UHURA challenge: overlap, boundary, centreline, calibre, branch and topology metrics, rank-based statistics, LaTeX tables and figures."
 readme = "README.md"
 requires-python = ">=3.10"

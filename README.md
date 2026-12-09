@@ -147,7 +147,8 @@ file, and environment variables such as `${SMILE_UHURA_DATA}` are expanded.
 | `n_bootstrap` | `2000` | Bootstrap resamples for the ranking-agreement intervals. |
 | `random_seed` | `0` | Seed of the bootstrap. |
 | `method_order` | baselines, then alphabetical | Order of the methods in the box plots. |
-| `expert_ratings` | none | Optional CSV with columns `Dataset`, `Method` and one numeric column per rating criterion, holding each method's median rating. Enables the expert-correlation analysis. |
+| `expert_ratings` | none | Optional CSV of expert ratings, either per-method medians (`Dataset`, `Method`, one numeric column per criterion) or individual ratings (`Dataset`, `Volume`, `Method`, `Rater`, one column per criterion). Enables the expert-correlation analysis (see [Statistical analysis](#statistical-analysis)). |
+| `expert_rating_gate` | `{}` | Optional rule tying one rating criterion to another, for individual ratings: `{Q1: Q2}` counts a rater's Q1 as 0 wherever that rater gave Q2 = 0. |
 | `percase_csv` | `out_dir/metrics_percase.csv` | Analyse an existing per-case metrics table instead, for example the one in `paper_results/`. |
 | `plot_style` | | `dpi`, `font_size`, `figsize_cd`, `figsize_bar`, `figsize_heatmap`, `figsize_box`, `palette`, `box_palette`, `style` (a Matplotlib style), and `box_limits`, a mapping from metric to an axis cap: for each listed metric an additional "limited" box plot is drawn, so that a few extreme methods do not hide the differences between the rest. |
 
@@ -206,7 +207,7 @@ surface, patch topology), so scoring many methods against the same case is fast.
 | `tables/per_method_median_iqr_<scope>.csv`, `tables/per_method_mean_sd_<scope>.csv` | Per-method summaries for each dataset and for all cases (`AllCases`). |
 | `tables/conover_pvalues_<metric>.csv` | Holm-adjusted Conover-Friedman *p*-value matrix. |
 | `tables/wilcoxon_vs_<baseline>.csv` | Wilcoxon signed-rank test of every method against a baseline, with median difference, direction, raw and Holm-adjusted *p*. |
-| `tables/metric_expert_correlation.csv` | Correlation of metrics with expert ratings (only with `expert_ratings`). |
+| `tables/metric_expert_correlation.csv`, `tables/expert_ratings_median.csv` | Correlation of metrics with expert ratings, and the median ratings it used (only with `expert_ratings`). With individual ratings, also `*_all_rated.csv` for every fully rated volume. |
 | `tables/tex/*.tex` | LaTeX versions: median and IQR tables per scope, the discriminative-power table and the expert-correlation table. They need the `booktabs` package. |
 | `plots/cd_<metric>.pdf/.png` | Critical difference diagrams. |
 | `plots/metric_discriminative_power.pdf/.png` | Kendall's *W* of every metric, coloured by family, annotated with the number of significant pairs. |
@@ -318,27 +319,73 @@ case enters a metric's analysis only if every method has a value for it.
   outcome of an evaluation.
 - **Expert agreement.** When `expert_ratings` is given, the per-method median of each metric
   is correlated (Spearman) with the median expert rating across methods, for each dataset and
-  rating criterion, with Holm correction over the metrics within each column.
+  rating criterion, with Holm correction over the metrics within each column. The ratings
+  file can hold either per-method median ratings (columns `Dataset`, `Method` and one column
+  per criterion) or individual ratings (columns `Dataset`, `Volume`, `Method`, `Rater` and
+  one column per criterion). Individual ratings are averaged over raters for each volume and
+  method, and the median over volumes is taken; only volumes rated for every method are
+  used. With individual ratings, two tables are written: `metric_expert_correlation`, on the
+  rated volumes that also have a reference segmentation (so that ratings and metrics describe
+  the same volumes), and `metric_expert_correlation_all_rated`, on every fully rated volume.
+  `expert_rating_gate` optionally ties one criterion to another: `{Q1: Q2}` counts a rater's
+  Q1 as 0 wherever that rater gave Q2 = 0.
 - **Consolidated ranking.** The mean of the per-metric mean ranks over the chosen metric set.
 
 ## Reproducing the paper
 
 ### From the published per-case results (no image data)
 
-[`paper_results/metrics_percase.csv`](paper_results/metrics_percase.csv) holds every metric
-for the 18 methods on the 11 test cases (4 from the Open dataset and 7 from the Secret
-dataset), and [`paper_results/expert_ratings.csv`](paper_results/expert_ratings.csv) the
-median expert ratings (Q1: small vessel delineation; Q2: freedom from noise). To regenerate
-all statistics, tables and figures of the paper:
+[`paper_results/`](paper_results) holds everything needed:
+
+| File | Content |
+|---|---|
+| `metrics_percase.csv` | Every metric for the 18 methods on the 11 test cases (4 from the Open dataset and 7 from the Secret dataset). |
+| `expert_ratings_per_volume.csv` | The individual expert ratings: three raters (pseudonymised as R1 to R3), 18 methods, Q1 (small vessel delineation) and Q2 (freedom from noise), each from 0 (unacceptable) to 5 (excellent). Volume yv98 was rated for only seven methods and is therefore not used. |
+| `reference_sensitivity/` | Per-case results of the reference-sensitivity analysis (see below). |
+
+To regenerate the statistics, tables and figures of the paper:
 
 ```bash
 smile-uhura stats --config configs/paper_results.yaml --metric-set paper
+smile-uhura stats --config configs/paper_results.yaml --metric-set consolidated
+smile-uhura stats --config configs/paper_results.yaml --metric-set challenge
 ```
 
-Outputs are written to `outputs/paper_results/`. Use `--metric-set consolidated` for the
-analyses of the recommended seven-metric set (including the expert-correlation table) and
-`--metric-set challenge` for the challenge metrics alone (including the mean-rank table of
-the five challenge metrics in `consolidated_ranking.csv`).
+Each run writes to `outputs/paper_results/` (copy the folder between runs to keep all
+three). The `paper` set gives the Kendall's *W* figure, the redundancy heatmap, the ranking
+agreement with Dice and the box plots. The `consolidated` set gives the seven-metric analyses
+and ranking, and the two expert-correlation tables: `metric_expert_correlation` (Table A.21,
+the 11 rated volumes with a reference segmentation) and
+`metric_expert_correlation_all_rated` (Table A.22, all 17 fully rated volumes). The
+`challenge` set gives the analyses of the five challenge metrics, including their mean-rank
+table in `consolidated_ranking.csv`.
+
+### Reference-sensitivity analysis (Appendix E)
+
+This analysis asks how much the ranking of the methods depends on the manual reference. Every
+method is rescored against four altered versions of each reference: the reference plus all
+voxels predicted by at least 9 or at least 12 of the 18 methods (consensus-augmented), the
+reference dilated by one voxel, and the reference after a morphological opening. The method
+ranking under each version is compared with the original one (Kendall's tau of the mean-rank
+orderings and the largest change in rank position), for the seven-metric set and for the five
+challenge metrics. The two scripts are in
+[`scripts/reference_sensitivity/`](scripts/reference_sensitivity):
+
+```bash
+# summary and the three LaTeX tables of Appendix E, from the published per-case results
+python scripts/reference_sensitivity/analyse.py
+
+# recompute the per-case results from the image data (one case per call)
+python scripts/reference_sensitivity/compute.py --config configs/reproduce_paper.yaml \
+    --dataset Open --case sub001 --out outputs/reference_sensitivity/cases
+python scripts/reference_sensitivity/analyse.py --results outputs/reference_sensitivity/cases
+```
+
+`analyse.py` first checks that the unperturbed condition reproduces `metrics_percase.csv`,
+then writes `ranking_stability.csv`, `tab_sens_main.tex`, `tab_sens_metric.tex` and
+`tab_sens_pos.tex` to `outputs/reference_sensitivity/`. `compute.py` scores every method
+five times per case and keeps the predictions of all methods for that case in memory, so it
+takes several times longer than the main metric computation.
 
 ### From the image data
 
@@ -359,8 +406,8 @@ The full computation takes about 25 seconds per case and method on a desktop com
 The challenge metrics were originally computed during the challenge with the EvaluateSegmentation
 tool; this package reimplements them and reproduces those values. The vessel-specific
 metrics, all statistical analyses, tables and figures of the paper were produced with this
-package. The development scripts that preceded it have been folded into the package and are
-not published separately.
+package and with the reference-sensitivity scripts above. The development scripts that
+preceded the package have been folded into it and are not published separately.
 
 ## Testing
 
@@ -372,8 +419,9 @@ pytest
   branching tree, a broken branch, a spurious blob).
 - `tests/test_paper_results.py` checks that the statistics computed from `paper_results/`
   match the values reported in the paper (Kendall's *W*, number of significant pairs, ranking
-  agreement with bootstrap intervals, redundancy, expert correlations), and checks the
-  handling of repeated case IDs and of the significance level.
+  agreement with bootstrap intervals, redundancy, both expert-correlation tables with their
+  Holm-adjusted *p*-values, and the reference-sensitivity table), and checks the handling of
+  repeated case IDs, the significance level and the escaping of names.
 - With `SMILE_UHURA_DATA` set, `test_full_reproduction` also recomputes every metric from the
   images and compares it with `paper_results/`.
 
@@ -479,6 +527,9 @@ The Open dataset can be cited as:
   year      = {2022}
 }
 ```
+
+The same information is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this
+repository". Each release of this repository is also archived on Zenodo with its own DOI.
 
 Please also cite the works behind the metrics you report, in particular Taha and Hanbury
 (2015, EvaluateSegmentation), Aydin et al. (2021, balanced average Hausdorff distance), Shit

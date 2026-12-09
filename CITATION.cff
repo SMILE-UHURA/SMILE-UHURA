@@ -1,0 +1,144 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the SMILE-UHURA challenge paper given under preferred-citation."
+type: software
+title: "SMILE-UHURA evaluation pipeline: evaluation and benchmarking of 3D vessel segmentation"
+abstract: >-
+  A general-purpose toolkit for evaluating and benchmarking 3D segmentations of vessels
+  and other tubular structures. It computes per-case overlap, boundary, centreline,
+  calibre-stratified, branch and topology metrics, runs a rank-based statistical
+  comparison of methods (Friedman test with Kendall's W, Conover-Friedman post hoc tests
+  with Holm correction, critical difference diagrams, Wilcoxon tests against baselines,
+  metric redundancy, ranking agreement and correlation with expert ratings), and writes
+  CSV and LaTeX tables, box plots and a consolidated ranking. It is the code behind every
+  quantitative result of the SMILE-UHURA challenge paper, whose results can be regenerated
+  from the per-case data shipped with it.
+authors:
+  - family-names: Chatterjee
+    given-names: Soumick
+  - family-names: Mattern
+    given-names: Hendrik
+  - family-names: Dubost
+    given-names: Florian
+  - family-names: Schreiber
+    given-names: Stefanie
+  - family-names: Nürnberger
+    given-names: Andreas
+  - family-names: Speck
+    given-names: Oliver
+version: 1.0.1
+date-released: "2026-12-09"
+license: Apache-2.0
+repository-code: "https://github.com/SMILE-UHURA/SMILE-UHURA"
+url: "https://smile-uhura.github.io/"
+keywords:
+  - vessel segmentation
+  - evaluation metrics
+  - clDice
+  - topology
+  - benchmarking
+  - statistics
+  - magnetic resonance angiography
+  - challenge
+preferred-citation:
+  type: article
+  title: "SMILE-UHURA Challenge - Small Vessel Segmentation at Mesoscopic Scale from Ultra-High Resolution 7T Magnetic Resonance Angiograms"
+  journal: "Medical Image Analysis"
+  year: 2026
+  notes: "Accepted for publication"
+  authors:
+    - family-names: Chatterjee
+      given-names: Soumick
+    - family-names: Mattern
+      given-names: Hendrik
+    - family-names: Dörner
+      given-names: Marc
+    - family-names: Sciarra
+      given-names: Alessandro
+    - family-names: Dubost
+      given-names: Florian
+    - family-names: Schnurre
+      given-names: Hannes
+    - family-names: Khatun
+      given-names: Rupali
+    - family-names: Yu
+      given-names: Chun-Chih
+    - family-names: Hsieh
+      given-names: Tsung-Lin
+    - family-names: Tsai
+      given-names: Yi-Shan
+    - family-names: Fang
+      given-names: Yi-Zeng
+    - family-names: Yang
+      given-names: Yung-Ching
+    - family-names: Huang
+      given-names: Juinn-Dar
+    - family-names: Xu
+      given-names: Marshall
+    - family-names: Liu
+      given-names: Siyu
+    - family-names: Ribeiro
+      given-names: Fernanda L.
+    - family-names: Bollmann
+      given-names: Saskia
+    - family-names: Chintalapati
+      given-names: Karthikesh Varma
+    - family-names: Radhakrishna
+      given-names: Chethan Mysuru
+    - family-names: Kumar
+      given-names: Sri Chandana Hudukula Ram
+    - family-names: Sutrave
+      given-names: Raviteja
+    - family-names: Qayyum
+      given-names: Abdul
+    - family-names: Mazher
+      given-names: Moona
+    - family-names: Razzak
+      given-names: Imran
+    - family-names: Rodero
+      given-names: Cristobal
+    - family-names: Niederer
+      given-names: Steven A.
+    - family-names: Lin
+      given-names: Fengming
+    - family-names: Xia
+      given-names: Yan
+    - family-names: Wang
+      given-names: Jiacheng
+    - family-names: Qiu
+      given-names: Riyu
+    - family-names: Wang
+      given-names: Liansheng
+    - family-names: Yazdan Panah
+      given-names: Arya
+    - family-names: El Jurdi
+      given-names: Rosana
+    - family-names: Fu
+      given-names: Guanghui
+    - family-names: Arslan
+      given-names: Janan
+    - family-names: Vaillant
+      given-names: Ghislain
+    - family-names: Valabregue
+      given-names: Romain
+    - family-names: Dormont
+      given-names: Didier
+    - family-names: Stankoff
+      given-names: Bruno
+    - family-names: Colliot
+      given-names: Olivier
+    - family-names: Vargas
+      given-names: Luisa
+    - family-names: Chacón
+      given-names: Isai Daniel
+    - family-names: Pitsiorlas
+      given-names: Ioannis
+    - family-names: Arbeláez
+      given-names: Pablo
+    - family-names: Zuluaga
+      given-names: Maria A.
+    - family-names: Schreiber
+      given-names: Stefanie
+    - family-names: Speck
+      given-names: Oliver
+    - family-names: Nürnberger
+      given-names: Andreas
