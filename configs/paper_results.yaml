@@ -1,0 +1,44 @@
+# Reproduces every statistic, table and figure of the SMILE-UHURA manuscript from the
+# published per-case metrics in paper_results/, without any image data.
+#
+# This is the same analysis as reproduce_paper.yaml, minus the metric computation:
+# 18 methods, 11 test subjects (4 from the Open dataset, 7 from the Secret dataset).
+#
+#   smile-uhura stats --config configs/paper_results.yaml --metric-set paper
+
+out_dir: ../outputs/paper_results
+percase_csv: ../paper_results/metrics_percase.csv
+metric_set: paper
+baselines:
+  - Baseline DS6
+  - Baseline UNet MSS
+alpha: 0.05
+n_bootstrap: 2000
+random_seed: 0
+expert_ratings: ../paper_results/expert_ratings.csv
+
+# Method order used in the manuscript's figures and tables.
+method_order:
+  - Baseline UNet MSS
+  - Baseline DS6
+  - ADAR_LAB UNesT
+  - ADAR_LAB TriUNet
+  - ADAR_LAB nnUNet
+  - ADAR_LAB SwinUNETR
+  - Koala Manual
+  - Koala OM1
+  - Koala OM2
+  - neuRoSliCCe MIP
+  - neuRoSliCCe multiMIP
+  - neuRoSliCCe DS6_MIP
+  - PBI Scrolling 2D UNet
+  - PBI nnUNet
+  - Dolphins
+  - FunPixel
+  - LSGroup
+  - EURECOM-UNIANDES
+
+plot_style:
+  box_limits:
+    bAVD: 3
+    BettiErr1: 6

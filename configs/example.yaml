@@ -1,0 +1,31 @@
+# Minimal example: point this at your own reference segmentations and predictions.
+#
+# Expected layout (relative paths are resolved against this file's folder):
+#   ground_truth/<case>.nii.gz
+#   predictions/<method_folder>/<case>.nii.gz
+#
+# Run with:  smile-uhura run --config my_config.yaml
+
+out_dir: ./smile_uhura_outputs
+metric_set: consolidated        # challenge | vessel | consolidated | paper | all
+baselines: []                   # display names of reference methods (Wilcoxon tests, red line in box plots)
+alpha: 0.05                     # significance level for all tests
+n_bootstrap: 2000               # bootstrap resamples for the ranking-agreement intervals
+random_seed: 0
+
+datasets:
+  - name: MyDataset
+    gt_dir: ./ground_truth
+    pred_root: ./predictions
+    method_map: {}              # {} = use every sub-folder of pred_root, named after itself
+    case_insensitive_aliasing: true
+
+# Optional settings
+# method_order: [MethodA, MethodB]      # order of methods in the figures
+# expert_ratings: ./ratings.csv         # columns: Dataset, Method, then one column per criterion
+# percase_csv: ./metrics_percase.csv    # analyse an existing metrics table instead of out_dir's
+
+plot_style:
+  dpi: 200
+  font_size: 10
+  # box_limits: {bAVD: 3}               # also draw a box plot capped at this value

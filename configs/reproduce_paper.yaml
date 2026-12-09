@@ -1,0 +1,97 @@
+# Reproduces the evaluation reported in the SMILE-UHURA manuscript:
+# 18 methods, 11 test subjects (4 from the Open dataset, 7 from the Secret dataset).
+#
+# Set the environment variable SMILE_UHURA_DATA to a folder laid out as
+#
+#   open/reference/<case>.nii.gz            manual reference segmentations
+#   open/predictions/<method_folder>/<case>.nii.gz
+#   secret/reference/<case>.nii.gz
+#   secret/predictions/<method_folder>/<case>.nii.gz
+#
+# The method folder names below are those of the challenge submissions; each is
+# mapped to the display name used in the manuscript. Run with
+#
+#   smile-uhura run --config configs/reproduce_paper.yaml --metric-set paper
+
+out_dir: ../outputs/reproduce_paper
+metric_set: paper
+baselines:
+  - Baseline DS6
+  - Baseline UNet MSS
+alpha: 0.05
+n_bootstrap: 2000
+random_seed: 0
+expert_ratings: ../paper_results/expert_ratings.csv
+
+datasets:
+  - name: Open
+    gt_dir: ${SMILE_UHURA_DATA}/open/reference
+    pred_root: ${SMILE_UHURA_DATA}/open/predictions
+    method_map:
+      adar_nnunet: ADAR_LAB nnUNet
+      adar_swinunetr: ADAR_LAB SwinUNETR
+      adar_triunet: ADAR_LAB TriUNet
+      adar_unest: ADAR_LAB UNesT
+      Baseline_DS6: Baseline DS6
+      Baseline_UNet-MSS: Baseline UNet MSS
+      Dolphin: Dolphins
+      eurecom-uniandes: EURECOM-UNIANDES
+      FunPixel: FunPixel
+      koala_manual: Koala Manual
+      koala_om1: Koala OM1
+      koala_om2: Koala OM2
+      LSGroup: LSGroup
+      neuRoSliCCe_DS6-MIP: neuRoSliCCe DS6_MIP
+      neuRoSliCCe_MIP: neuRoSliCCe MIP
+      neuRoSliCCe_multi-MIP: neuRoSliCCe multiMIP
+      PariaBrain_nnUNet: PBI nnUNet
+      ParisBrainInstitute_Scrolling2DUNet: PBI Scrolling 2D UNet
+
+  - name: Secret
+    gt_dir: ${SMILE_UHURA_DATA}/secret/reference
+    pred_root: ${SMILE_UHURA_DATA}/secret/predictions
+    method_map:
+      adar_nnunet: ADAR_LAB nnUNet
+      adar_swinunetr: ADAR_LAB SwinUNETR
+      adar_triunet: ADAR_LAB TriUNet
+      adar_unest: ADAR_LAB UNesT
+      Dolphin: Dolphins
+      eurecom-uniandes: EURECOM-UNIANDES
+      FunPixel: FunPixel
+      koala_manual: Koala Manual
+      koala_om1: Koala OM1
+      koala_om2: Koala OM2
+      LSgroup: LSGroup
+      neuRoSliCCe_DS6: Baseline DS6
+      neuRoSliCCe_DS6-MIP: neuRoSliCCe DS6_MIP
+      neuRoSliCCe_MIP: neuRoSliCCe MIP
+      neuRoSliCCe_multi-MIP: neuRoSliCCe multiMIP
+      neuRoSliCCe_UNet-MSS: Baseline UNet MSS
+      PariaBrain_nnUNet: PBI nnUNet
+      ParisBrainInstitute_Scrolling2DUNet: PBI Scrolling 2D UNet
+
+# Method order used in the manuscript's figures and tables.
+method_order:
+  - Baseline UNet MSS
+  - Baseline DS6
+  - ADAR_LAB UNesT
+  - ADAR_LAB TriUNet
+  - ADAR_LAB nnUNet
+  - ADAR_LAB SwinUNETR
+  - Koala Manual
+  - Koala OM1
+  - Koala OM2
+  - neuRoSliCCe MIP
+  - neuRoSliCCe multiMIP
+  - neuRoSliCCe DS6_MIP
+  - PBI Scrolling 2D UNet
+  - PBI nnUNet
+  - Dolphins
+  - FunPixel
+  - LSGroup
+  - EURECOM-UNIANDES
+
+plot_style:
+  box_limits:
+    bAVD: 3
+    BettiErr1: 6
